@@ -36,4 +36,32 @@
     <string name="navigation_summary">আপনার পছন্দের ন্যাভিগেশন মাধ্যম বেছে নিন</string>
     <string name="gesture_navigation">জেশচার ন্যাভিগেশন</string>
     <string name="navbar_navigation">ত্রি-বোতাম ন্যাভিগেশন</string>
+
+    <!-- Automotive -->
+    <string name="car_network_title">ওয়াই-ফাইয়ে কানেক্ট করুন</string>
+    <string name="car_network_connected">%1$s-এ কানেক্ট করা আছে।</string>
+    <string name="car_network_not_connected">কানেক্ট করা নেই। ওয়াই-ফাই থেকে আপনি সফটওয়্যার আপডেট, সঠিক সময় ও অনলাইন পরিষেবা পান।</string>
+    <string name="car_network_action">ওয়াই-ফাই সেটিংস</string>
+    <string name="car_bluetooth_title">আপনার ফোন পেয়ার করুন</string>
+    <string name="car_bluetooth_paired">পেয়ার করা হয়েছে: %1$s</string>
+    <string name="car_bluetooth_none">এখনও কোনও ফোন পেয়ার করা হয়নি। কল, মিডিয়া ও Android Auto-এর জন্য একটি পেয়ার করুন।</string>
+    <string name="car_bluetooth_action">ব্লুটুথ সেটিংস</string>
+    <string name="car_lockscreen_title">আপনার প্রোফাইল সুরক্ষিত রাখুন</string>
+    <string name="car_lockscreen_set">একটি স্ক্রিন লক সেট করা আছে।</string>
+    <string name="car_lockscreen_none">চাইলে প্রোফাইল আনলক করতে পিন, প্যাটার্ন বা পাসওয়ার্ড চাইতে পারেন।</string>
+    <string name="car_lockscreen_action_set">স্ক্রিন লক সেট করুন</string>
+    <string name="car_lockscreen_action_change">স্ক্রিন লক পরিবর্তন করুন</string>
+    <string name="car_google_title">আপনার Google অ্যাকাউন্ট যোগ করুন</string>
+    <string name="car_google_added">%1$s হিসেবে সাইন-ইন করা আছে।</string>
+    <string name="car_google_none">Play Store ও Android Auto-এর জন্য প্রয়োজন।</string>
+    <string name="car_google_action">অ্যাকাউন্ট যোগ করুন</string>
+    <string name="car_profile_title">আপনাকে কী নামে ডাকব?</string>
+    <string name="car_profile_name_hint">আপনার নাম</string>
+    <string name="car_units_title">একক</string>
+    <string name="car_units_distance">দূরত্ব</string>
+    <string name="car_units_kilometers">কিলোমিটার</string>
+    <string name="car_units_miles">মাইল</string>
+    <string name="car_units_temperature">তাপমাত্রা</string>
+    <string name="car_units_celsius">সেলসিয়াস (°C)</string>
+    <string name="car_units_fahrenheit">ফারেনহাইট (°F)</string>
 </resources>

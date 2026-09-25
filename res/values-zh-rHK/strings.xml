@@ -21,4 +21,32 @@
     <string name="setup_location">定位服務</string>
     <string name="location_access_summary"><b>允許您許可的應用程式</b>使用您的定位資訊。可能包括您目前和過去的位置。</string>
     <string name="services_os_nav_keys_label"><b>使用虛擬按鍵</b>而非實體按鍵。</string>
+
+    <!-- Automotive -->
+    <string name="car_network_title">連接 Wi-Fi</string>
+    <string name="car_network_connected">已連接至 %1$s。</string>
+    <string name="car_network_not_connected">未連接。透過 Wi-Fi 可取得軟件更新、正確的時間和網上服務。</string>
+    <string name="car_network_action">Wi-Fi 設定</string>
+    <string name="car_bluetooth_title">配對您的手機</string>
+    <string name="car_bluetooth_paired">已配對：%1$s</string>
+    <string name="car_bluetooth_none">尚未配對任何手機。請配對一支手機以使用通話、媒體和 Android Auto。</string>
+    <string name="car_bluetooth_action">藍牙設定</string>
+    <string name="car_lockscreen_title">保護您的個人檔案</string>
+    <string name="car_lockscreen_set">已設定螢幕鎖定。</string>
+    <string name="car_lockscreen_none">您可以選擇要求輸入 PIN、上鎖圖案或密碼來解鎖個人檔案。</string>
+    <string name="car_lockscreen_action_set">設定螢幕鎖定</string>
+    <string name="car_lockscreen_action_change">變更螢幕鎖定</string>
+    <string name="car_google_title">新增您的 Google 帳戶</string>
+    <string name="car_google_added">已使用 %1$s 登入。</string>
+    <string name="car_google_none">Play 商店和 Android Auto 需要這個帳戶。</string>
+    <string name="car_google_action">新增帳戶</string>
+    <string name="car_profile_title">我們應該怎樣稱呼您？</string>
+    <string name="car_profile_name_hint">您的名字</string>
+    <string name="car_units_title">單位</string>
+    <string name="car_units_distance">距離</string>
+    <string name="car_units_kilometers">公里</string>
+    <string name="car_units_miles">英里</string>
+    <string name="car_units_temperature">溫度</string>
+    <string name="car_units_celsius">攝氏 (°C)</string>
+    <string name="car_units_fahrenheit">華氏 (°F)</string>
 </resources>

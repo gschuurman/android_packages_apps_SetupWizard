@@ -52,4 +52,32 @@
     <string name="theme_summary">Qaranlıq tema, bəzi ekranlarda batareyanın daha uzun müddət dayanmasına kömək etmək üçün qara arxaplan istifadə edir</string>
     <string name="dark">Qaranlıq</string>
     <string name="light">İşıqlı</string>
+
+    <!-- Automotive -->
+    <string name="car_network_title">Wi-Fi-a qoşulun</string>
+    <string name="car_network_connected">%1$s şəbəkəsinə qoşuldu.</string>
+    <string name="car_network_not_connected">Qoşulmayıb. Wi-Fi ilə proqram təminatı yeniləmələri, dəqiq vaxt və onlayn xidmətlər əldə edirsiniz.</string>
+    <string name="car_network_action">Wi-Fi ayarları</string>
+    <string name="car_bluetooth_title">Telefonunuzu cütləşdirin</string>
+    <string name="car_bluetooth_paired">Cütləşdirilib: %1$s</string>
+    <string name="car_bluetooth_none">Hələ heç bir telefon cütləşdirilməyib. Zənglər, media və Android Auto üçün birini cütləşdirin.</string>
+    <string name="car_bluetooth_action">Bluetooth ayarları</string>
+    <string name="car_lockscreen_title">Profilinizi qoruyun</string>
+    <string name="car_lockscreen_set">Ekran kilidi quraşdırılıb.</string>
+    <string name="car_lockscreen_none">İstəsəniz, profilin kilidini açmaq üçün PIN, model və ya parol tələb edin.</string>
+    <string name="car_lockscreen_action_set">Ekran kilidini quraşdırın</string>
+    <string name="car_lockscreen_action_change">Ekran kilidini dəyişin</string>
+    <string name="car_google_title">Google hesabınızı əlavə edin</string>
+    <string name="car_google_added">%1$s kimi daxil olunub.</string>
+    <string name="car_google_none">Play Store və Android Auto üçün lazımdır.</string>
+    <string name="car_google_action">Hesab əlavə edin</string>
+    <string name="car_profile_title">Sizə necə müraciət edək?</string>
+    <string name="car_profile_name_hint">Adınız</string>
+    <string name="car_units_title">Vahidlər</string>
+    <string name="car_units_distance">Məsafə</string>
+    <string name="car_units_kilometers">Kilometr</string>
+    <string name="car_units_miles">Mil</string>
+    <string name="car_units_temperature">Temperatur</string>
+    <string name="car_units_celsius">Selsi (°C)</string>
+    <string name="car_units_fahrenheit">Farenheyt (°F)</string>
 </resources>

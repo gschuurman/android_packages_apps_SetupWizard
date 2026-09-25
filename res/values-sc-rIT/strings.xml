@@ -43,4 +43,32 @@
     <string name="theme_summary">Su tema iscuru impreat un\'isfundu nieddu pro agiudare chi sa bateria abarret biva prus a longu in tzertos ischermos</string>
     <string name="dark">Iscuru</string>
     <string name="light">Craru</string>
+
+    <!-- Automotive -->
+    <string name="car_network_title">Connete·ti a su Wi-Fi</string>
+    <string name="car_network_connected">Connètidu a %1$s.</string>
+    <string name="car_network_not_connected">Non connètidu. Cun su Wi-Fi retzis is atualizatziones de su software, s\'ora giusta e is servìtzios in lìnia.</string>
+    <string name="car_network_action">Cunfiguratziones Wi-Fi</string>
+    <string name="car_bluetooth_title">Assòtzia su telèfonu tuo</string>
+    <string name="car_bluetooth_paired">Assotziadu: %1$s</string>
+    <string name="car_bluetooth_none">Ancora nissunu telèfonu assotziadu. Assòtzia·nde unu pro is mutidas, is cuntenutos multimediales e Android Auto.</string>
+    <string name="car_bluetooth_action">Cunfiguratziones Bluetooth</string>
+    <string name="car_lockscreen_title">Amparat su profilu tuo</string>
+    <string name="car_lockscreen_set">Est cunfiguradu unu blocu de s\'ischermu.</string>
+    <string name="car_lockscreen_none">Si boles, pedi unu PIN, unu modellu o una crae pro isblocare su profilu tuo.</string>
+    <string name="car_lockscreen_action_set">Cunfigura su blocu de s\'ischermu</string>
+    <string name="car_lockscreen_action_change">Muda su blocu de s\'ischermu</string>
+    <string name="car_google_title">Agiunghe su contu tuo de Google</string>
+    <string name="car_google_added">Intradu comente %1$s.</string>
+    <string name="car_google_none">Serbit pro su Play Store e pro Android Auto.</string>
+    <string name="car_google_action">Agiunghe contu</string>
+    <string name="car_profile_title">Comente ti depimus mutire?</string>
+    <string name="car_profile_name_hint">Su nùmene tuo</string>
+    <string name="car_units_title">Unidades</string>
+    <string name="car_units_distance">Distàntzia</string>
+    <string name="car_units_kilometers">Chilòmetros</string>
+    <string name="car_units_miles">Mìgias</string>
+    <string name="car_units_temperature">Temperadura</string>
+    <string name="car_units_celsius">Celsius (°C)</string>
+    <string name="car_units_fahrenheit">Fahrenheit (°F)</string>
 </resources>

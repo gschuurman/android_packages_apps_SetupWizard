@@ -52,4 +52,32 @@
     <string name="theme_summary">Το Σκούρο θέμα χρησιμοποιεί μαύρο φόντο για να συμβάλλει στην αύξηση της διάρκειας της μπαταρίας σε ορισμένες οθόνες</string>
     <string name="dark">Σκούρο</string>
     <string name="light">Ανοιχτόχρωμο</string>
+
+    <!-- Automotive -->
+    <string name="car_network_title">Σύνδεση σε Wi-Fi</string>
+    <string name="car_network_connected">Συνδέθηκε στο %1$s.</string>
+    <string name="car_network_not_connected">Δεν υπάρχει σύνδεση. Μέσω Wi-Fi λαμβάνετε ενημερώσεις λογισμικού, τη σωστή ώρα και διαδικτυακές υπηρεσίες.</string>
+    <string name="car_network_action">Ρυθμίσεις Wi-Fi</string>
+    <string name="car_bluetooth_title">Σύζευξη του τηλεφώνου σας</string>
+    <string name="car_bluetooth_paired">Σε σύζευξη: %1$s</string>
+    <string name="car_bluetooth_none">Δεν υπάρχει ακόμα τηλέφωνο σε σύζευξη. Κάντε σύζευξη για κλήσεις, πολυμέσα και Android Auto.</string>
+    <string name="car_bluetooth_action">Ρυθμίσεις Bluetooth</string>
+    <string name="car_lockscreen_title">Προστασία του προφίλ σας</string>
+    <string name="car_lockscreen_set">Έχει οριστεί κλείδωμα οθόνης.</string>
+    <string name="car_lockscreen_none">Προαιρετικά, απαιτήστε PIN, μοτίβο ή κωδικό πρόσβασης για το ξεκλείδωμα του προφίλ.</string>
+    <string name="car_lockscreen_action_set">Ορισμός κλειδώματος οθόνης</string>
+    <string name="car_lockscreen_action_change">Αλλαγή κλειδώματος οθόνης</string>
+    <string name="car_google_title">Προσθήκη του λογαριασμού σας Google</string>
+    <string name="car_google_added">Έχετε συνδεθεί ως %1$s.</string>
+    <string name="car_google_none">Απαιτείται για το Play Store και το Android Auto.</string>
+    <string name="car_google_action">Προσθήκη λογαριασμού</string>
+    <string name="car_profile_title">Πώς να σας αποκαλούμε;</string>
+    <string name="car_profile_name_hint">Το όνομά σας</string>
+    <string name="car_units_title">Μονάδες</string>
+    <string name="car_units_distance">Απόσταση</string>
+    <string name="car_units_kilometers">Χιλιόμετρα</string>
+    <string name="car_units_miles">Μίλια</string>
+    <string name="car_units_temperature">Θερμοκρασία</string>
+    <string name="car_units_celsius">Κελσίου (°C)</string>
+    <string name="car_units_fahrenheit">Φαρενάιτ (°F)</string>
 </resources>

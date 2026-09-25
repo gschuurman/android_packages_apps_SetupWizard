@@ -23,4 +23,32 @@
     <string name="setup_location">స్థానం సేవలు</string>
     <string name="location_access_summary"><b>మీ యొక్క స్థాన సమాచారాన్ని ఉపయోగించుకునేందుకు</b> మీ అనుమతి కోసం అడిగిన అనువర్తనాలను అనుమతించుము. ఇది మీ యొక్క ప్రస్తుత స్థానం మరియు గత స్థానాలను కూడా కలిగి ఉండవచ్చు.</string>
     <string name="services_os_nav_keys_label"><b>హార్డ్‌వేర్ కీలకు బదులుగా ఆన్ స్క్రీన్ నావిగేషన్ కీలను</b> ఉపయోగించుము.</string>
+
+    <!-- Automotive -->
+    <string name="car_network_title">Wi-Fiకి కనెక్ట్ చేయండి</string>
+    <string name="car_network_connected">%1$sకి కనెక్ట్ అయింది.</string>
+    <string name="car_network_not_connected">కనెక్ట్ కాలేదు. Wi-Fi ద్వారా మీకు సాఫ్ట్‌వేర్ అప్‌డేట్‌లు, సరైన సమయం, ఆన్‌లైన్ సేవలు లభిస్తాయి.</string>
+    <string name="car_network_action">Wi-Fi సెట్టింగ్‌లు</string>
+    <string name="car_bluetooth_title">మీ ఫోన్‌ను జత చేయండి</string>
+    <string name="car_bluetooth_paired">జత చేయబడింది: %1$s</string>
+    <string name="car_bluetooth_none">ఇంకా ఏ ఫోన్ జత చేయబడలేదు. కాల్‌లు, మీడియా, Android Auto కోసం ఒకటి జత చేయండి.</string>
+    <string name="car_bluetooth_action">బ్లూటూత్ సెట్టింగ్‌లు</string>
+    <string name="car_lockscreen_title">మీ ప్రొఫైల్‌ను రక్షించండి</string>
+    <string name="car_lockscreen_set">స్క్రీన్ లాక్ సెట్ చేయబడింది.</string>
+    <string name="car_lockscreen_none">కావాలంటే ప్రొఫైల్ అన్‌లాక్ చేయడానికి PIN, ఆకృతి లేదా పాస్‌వర్డ్‌ను తప్పనిసరి చేయండి.</string>
+    <string name="car_lockscreen_action_set">స్క్రీన్ లాక్ సెట్ చేయండి</string>
+    <string name="car_lockscreen_action_change">స్క్రీన్ లాక్‌ను మార్చండి</string>
+    <string name="car_google_title">మీ Google ఖాతాను జోడించండి</string>
+    <string name="car_google_added">%1$sగా సైన్ ఇన్ చేశారు.</string>
+    <string name="car_google_none">Play Store, Android Autoకి అవసరం.</string>
+    <string name="car_google_action">ఖాతాను జోడించండి</string>
+    <string name="car_profile_title">మిమ్మల్ని ఏమని పిలవాలి?</string>
+    <string name="car_profile_name_hint">మీ పేరు</string>
+    <string name="car_units_title">యూనిట్‌లు</string>
+    <string name="car_units_distance">దూరం</string>
+    <string name="car_units_kilometers">కిలోమీటర్లు</string>
+    <string name="car_units_miles">మైళ్లు</string>
+    <string name="car_units_temperature">ఉష్ణోగ్రత</string>
+    <string name="car_units_celsius">సెల్సియస్ (°C)</string>
+    <string name="car_units_fahrenheit">ఫారెన్‌హీట్ (°F)</string>
 </resources>

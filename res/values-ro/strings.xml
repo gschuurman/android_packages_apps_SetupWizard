@@ -52,4 +52,32 @@
     <string name="theme_summary">Tema întunecată folosește un fundal negru pentru a menține bateria în viață mai mult timp pe unele ecrane</string>
     <string name="dark">Întunecat</string>
     <string name="light">Luminos</string>
+
+    <!-- Automotive -->
+    <string name="car_network_title">Conectează-te la Wi-Fi</string>
+    <string name="car_network_connected">Conectat la %1$s.</string>
+    <string name="car_network_not_connected">Neconectat. Prin Wi-Fi primești actualizări de software, ora exactă și servicii online.</string>
+    <string name="car_network_action">Setări Wi-Fi</string>
+    <string name="car_bluetooth_title">Asociază telefonul</string>
+    <string name="car_bluetooth_paired">Asociat: %1$s</string>
+    <string name="car_bluetooth_none">Niciun telefon asociat încă. Asociază unul pentru apeluri, conținut media și Android Auto.</string>
+    <string name="car_bluetooth_action">Setări Bluetooth</string>
+    <string name="car_lockscreen_title">Protejează-ți profilul</string>
+    <string name="car_lockscreen_set">Este setată o blocare a ecranului.</string>
+    <string name="car_lockscreen_none">Opțional, solicită un PIN, un model sau o parolă pentru deblocarea profilului.</string>
+    <string name="car_lockscreen_action_set">Setează blocarea ecranului</string>
+    <string name="car_lockscreen_action_change">Schimbă blocarea ecranului</string>
+    <string name="car_google_title">Adaugă contul Google</string>
+    <string name="car_google_added">Conectat ca %1$s.</string>
+    <string name="car_google_none">Necesar pentru Magazin Play și Android Auto.</string>
+    <string name="car_google_action">Adaugă un cont</string>
+    <string name="car_profile_title">Cum să-ți spunem?</string>
+    <string name="car_profile_name_hint">Numele tău</string>
+    <string name="car_units_title">Unități</string>
+    <string name="car_units_distance">Distanță</string>
+    <string name="car_units_kilometers">Kilometri</string>
+    <string name="car_units_miles">Mile</string>
+    <string name="car_units_temperature">Temperatură</string>
+    <string name="car_units_celsius">Celsius (°C)</string>
+    <string name="car_units_fahrenheit">Fahrenheit (°F)</string>
 </resources>

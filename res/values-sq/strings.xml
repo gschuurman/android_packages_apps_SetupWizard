@@ -52,4 +52,32 @@
     <string name="theme_summary">Tema e errët përdor një sfond të zi për të ndihmuar në ruajtjen e baterisë më gjatë në disa ekrane</string>
     <string name="dark">E errët</string>
     <string name="light">E bardhë</string>
+
+    <!-- Automotive -->
+    <string name="car_network_title">Lidhu me Wi-Fi</string>
+    <string name="car_network_connected">Lidhur me %1$s.</string>
+    <string name="car_network_not_connected">Nuk je lidhur. Wi-Fi të jep përditësime të softuerit, orën e saktë dhe shërbime në linjë.</string>
+    <string name="car_network_action">Cilësimet e Wi-Fi</string>
+    <string name="car_bluetooth_title">Çifto telefonin</string>
+    <string name="car_bluetooth_paired">Çiftuar: %1$s</string>
+    <string name="car_bluetooth_none">Asnjë telefon nuk është çiftuar ende. Çifto një për telefonata, media dhe Android Auto.</string>
+    <string name="car_bluetooth_action">Cilësimet e Bluetooth</string>
+    <string name="car_lockscreen_title">Mbro profilin tënd</string>
+    <string name="car_lockscreen_set">Është caktuar një kyçje ekrani.</string>
+    <string name="car_lockscreen_none">Sipas dëshirës, kërko një PIN, motiv ose fjalëkalim për të shkyçur profilin.</string>
+    <string name="car_lockscreen_action_set">Cakto kyçjen e ekranit</string>
+    <string name="car_lockscreen_action_change">Ndrysho kyçjen e ekranit</string>
+    <string name="car_google_title">Shto llogarinë tënde të Google</string>
+    <string name="car_google_added">Identifikuar si %1$s.</string>
+    <string name="car_google_none">Nevojitet për Play Store dhe Android Auto.</string>
+    <string name="car_google_action">Shto llogari</string>
+    <string name="car_profile_title">Si të të thërrasim?</string>
+    <string name="car_profile_name_hint">Emri yt</string>
+    <string name="car_units_title">Njësitë</string>
+    <string name="car_units_distance">Distanca</string>
+    <string name="car_units_kilometers">Kilometra</string>
+    <string name="car_units_miles">Milje</string>
+    <string name="car_units_temperature">Temperatura</string>
+    <string name="car_units_celsius">Celsius (°C)</string>
+    <string name="car_units_fahrenheit">Fahrenheit (°F)</string>
 </resources>

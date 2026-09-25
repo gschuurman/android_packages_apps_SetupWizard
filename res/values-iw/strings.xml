@@ -52,4 +52,32 @@
     <string name="theme_summary">ערכת נושא כהה משתמשת ברקע שחור כדי לשמור על  זמן סוללה ארוך יותר במסכים מסויימים</string>
     <string name="dark">כהה</string>
     <string name="light">בהיר</string>
+
+    <!-- Automotive -->
+    <string name="car_network_title">התחברות ל-Wi-Fi</string>
+    <string name="car_network_connected">מחובר אל %1$s.</string>
+    <string name="car_network_not_connected">לא מחובר. דרך Wi-Fi מקבלים עדכוני תוכנה, את השעה הנכונה ושירותים מקוונים.</string>
+    <string name="car_network_action">הגדרות Wi-Fi</string>
+    <string name="car_bluetooth_title">התאמת הטלפון</string>
+    <string name="car_bluetooth_paired">מותאם: %1$s</string>
+    <string name="car_bluetooth_none">עדיין לא הותאם טלפון. אפשר להתאים טלפון לשיחות, למדיה ול-Android Auto.</string>
+    <string name="car_bluetooth_action">הגדרות Bluetooth</string>
+    <string name="car_lockscreen_title">הגנה על הפרופיל</string>
+    <string name="car_lockscreen_set">הוגדרה נעילת מסך.</string>
+    <string name="car_lockscreen_none">אפשר לדרוש קוד אימות, קו ביטול נעילה או סיסמה לביטול נעילת הפרופיל.</string>
+    <string name="car_lockscreen_action_set">הגדרת נעילת מסך</string>
+    <string name="car_lockscreen_action_change">שינוי נעילת המסך</string>
+    <string name="car_google_title">הוספת חשבון Google</string>
+    <string name="car_google_added">מחובר בתור %1$s.</string>
+    <string name="car_google_none">נדרש לחנות Play ול-Android Auto.</string>
+    <string name="car_google_action">הוספת חשבון</string>
+    <string name="car_profile_title">איך לקרוא לך?</string>
+    <string name="car_profile_name_hint">השם שלך</string>
+    <string name="car_units_title">יחידות</string>
+    <string name="car_units_distance">מרחק</string>
+    <string name="car_units_kilometers">קילומטרים</string>
+    <string name="car_units_miles">מיילים</string>
+    <string name="car_units_temperature">טמפרטורה</string>
+    <string name="car_units_celsius">צלזיוס (°C)</string>
+    <string name="car_units_fahrenheit">פרנהייט (°F)</string>
 </resources>

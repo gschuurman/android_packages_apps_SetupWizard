@@ -23,4 +23,32 @@
     <string name="setup_location">ଅବସ୍ଥାନ ସେବାଗୁଡିକ</string>
     <string name="location_access_summary">ଆପଣଙ୍କ ଅବ‍ସ୍ଥାନ ସୂଚନା ବ୍ୟବହାର କରିବା ପାଇଁ<b>ଯେଉଁ ଆପ୍ଲିକେସନ୍‍ ଆପଣଙ୍କ ଠାରୁ ଅନୁମତି ମା୍ଗିଛନ୍ତି। ତାଙ୍କୁ ଅନୁମତି ଦିଅନ୍ତୁ।</b> ଏହା ଆପଣଙ୍କ ସମ୍ପ୍ରତୋ ଅବ‍ସ୍ଥାନ ଓ ପୂର୍ବ ଅବ‍ସ୍ଥାନ ଅନ୍ତଭୁକ୍ତ କ୍ରିପାରେ।</string>
     <string name="services_os_nav_keys_label">ହା୍ର୍ଡ୍‍ଓୟାର୍‍ କୀ ବଦଳରେ<b>ଅନ୍‍ସ୍କ୍ରିନ୍‍ ନେଭିଗେସନ୍‍ କୀ ବ୍ୟବହାର କରନ୍ତୁ</b> ।</string>
+
+    <!-- Automotive -->
+    <string name="car_network_title">ୱାଇ-ଫାଇ ସହ ସଂଯୋଗ କରନ୍ତୁ</string>
+    <string name="car_network_connected">%1$s ସହ ସଂଯୁକ୍ତ।</string>
+    <string name="car_network_not_connected">ସଂଯୁକ୍ତ ନାହିଁ। ୱାଇ-ଫାଇ ମାଧ୍ୟମରେ ଆପଣ ସଫ୍ଟୱେର ଅପଡେଟ, ସଠିକ ସମୟ ଓ ଅନଲାଇନ ସେବା ପାଆନ୍ତି।</string>
+    <string name="car_network_action">ୱାଇ-ଫାଇ ସେଟିଂସ</string>
+    <string name="car_bluetooth_title">ଆପଣଙ୍କ ଫୋନ ପେୟାର କରନ୍ତୁ</string>
+    <string name="car_bluetooth_paired">ପେୟାର ହୋଇଛି: %1$s</string>
+    <string name="car_bluetooth_none">ଏପର୍ଯ୍ୟନ୍ତ କୌଣସି ଫୋନ ପେୟାର ହୋଇନାହିଁ। କଲ, ମିଡିଆ ଓ Android Auto ପାଇଁ ଗୋଟିଏ ପେୟାର କରନ୍ତୁ।</string>
+    <string name="car_bluetooth_action">ବ୍ଲୁଟୁଥ ସେଟିଂସ</string>
+    <string name="car_lockscreen_title">ଆପଣଙ୍କ ପ୍ରୋଫାଇଲ ସୁରକ୍ଷିତ କରନ୍ତୁ</string>
+    <string name="car_lockscreen_set">ସ୍କ୍ରିନ ଲକ ସେଟ କରାଯାଇଛି।</string>
+    <string name="car_lockscreen_none">ଚାହିଁଲେ ପ୍ରୋଫାଇଲ ଅନଲକ କରିବା ପାଇଁ PIN, ପାଟର୍ନ କିମ୍ବା ପାସୱାର୍ଡ ଆବଶ୍ୟକ କରନ୍ତୁ।</string>
+    <string name="car_lockscreen_action_set">ସ୍କ୍ରିନ ଲକ ସେଟ କରନ୍ତୁ</string>
+    <string name="car_lockscreen_action_change">ସ୍କ୍ରିନ ଲକ ବଦଳାନ୍ତୁ</string>
+    <string name="car_google_title">ଆପଣଙ୍କ Google ଆକାଉଣ୍ଟ ଯୋଗ କରନ୍ତୁ</string>
+    <string name="car_google_added">%1$s ଭାବେ ସାଇନ ଇନ କରାଯାଇଛି।</string>
+    <string name="car_google_none">Play Store ଓ Android Auto ପାଇଁ ଆବଶ୍ୟକ।</string>
+    <string name="car_google_action">ଆକାଉଣ୍ଟ ଯୋଗ କରନ୍ତୁ</string>
+    <string name="car_profile_title">ଆମେ ଆପଣଙ୍କୁ କ’ଣ ବୋଲି ଡାକିବୁ?</string>
+    <string name="car_profile_name_hint">ଆପଣଙ୍କ ନାମ</string>
+    <string name="car_units_title">ଏକକ</string>
+    <string name="car_units_distance">ଦୂରତା</string>
+    <string name="car_units_kilometers">କିଲୋମିଟର</string>
+    <string name="car_units_miles">ମାଇଲ</string>
+    <string name="car_units_temperature">ତାପମାତ୍ରା</string>
+    <string name="car_units_celsius">ସେଲସିୟସ (°C)</string>
+    <string name="car_units_fahrenheit">ଫାରେନହାଇଟ (°F)</string>
 </resources>

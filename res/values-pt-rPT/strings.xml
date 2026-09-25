@@ -52,4 +52,32 @@
     <string name="theme_summary">O tema escuro usa um fundo preto para ajudar a obter mais tempo de bateria nalguns ecrãs</string>
     <string name="dark">Escuro</string>
     <string name="light">Claro</string>
+
+    <!-- Automotive -->
+    <string name="car_network_title">Ligar a uma rede Wi-Fi</string>
+    <string name="car_network_connected">Ligado a %1$s.</string>
+    <string name="car_network_not_connected">Sem ligação. O Wi-Fi permite obter atualizações de software, a hora certa e serviços online.</string>
+    <string name="car_network_action">Definições de Wi-Fi</string>
+    <string name="car_bluetooth_title">Sincronizar o seu telemóvel</string>
+    <string name="car_bluetooth_paired">Sincronizado: %1$s</string>
+    <string name="car_bluetooth_none">Ainda não há nenhum telemóvel sincronizado. Sincronize um para chamadas, multimédia e Android Auto.</string>
+    <string name="car_bluetooth_action">Definições de Bluetooth</string>
+    <string name="car_lockscreen_title">Proteger o seu perfil</string>
+    <string name="car_lockscreen_set">Está definido um bloqueio de ecrã.</string>
+    <string name="car_lockscreen_none">Opcionalmente, exija um PIN, padrão ou palavra-passe para desbloquear o seu perfil.</string>
+    <string name="car_lockscreen_action_set">Definir bloqueio de ecrã</string>
+    <string name="car_lockscreen_action_change">Alterar bloqueio de ecrã</string>
+    <string name="car_google_title">Adicionar a sua Conta Google</string>
+    <string name="car_google_added">Sessão iniciada como %1$s.</string>
+    <string name="car_google_none">Necessária para a Play Store e o Android Auto.</string>
+    <string name="car_google_action">Adicionar conta</string>
+    <string name="car_profile_title">Como devemos chamá-lo?</string>
+    <string name="car_profile_name_hint">O seu nome</string>
+    <string name="car_units_title">Unidades</string>
+    <string name="car_units_distance">Distância</string>
+    <string name="car_units_kilometers">Quilómetros</string>
+    <string name="car_units_miles">Milhas</string>
+    <string name="car_units_temperature">Temperatura</string>
+    <string name="car_units_celsius">Celsius (°C)</string>
+    <string name="car_units_fahrenheit">Fahrenheit (°F)</string>
 </resources>

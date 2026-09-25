@@ -27,4 +27,32 @@
     <string name="setup_services">Функције LineageOS-а</string>
     <string name="services_help_improve_cm">Помозите нам да побољшамо <xliff:g id="name" example="LineageOS">%s</xliff:g></string>
     <string name="services_os_nav_keys_label"><b>Користите навигациону дугмад на екрану</b> уместо хардверску.</string>
+
+    <!-- Automotive -->
+    <string name="car_network_title">Повезивање на WiFi</string>
+    <string name="car_network_connected">Повезано са мрежом %1$s.</string>
+    <string name="car_network_not_connected">Није повезано. Преко WiFi-ја добијате ажурирања софтвера, тачно време и онлајн услуге.</string>
+    <string name="car_network_action">Подешавања WiFi-ја</string>
+    <string name="car_bluetooth_title">Упарите телефон</string>
+    <string name="car_bluetooth_paired">Упарено: %1$s</string>
+    <string name="car_bluetooth_none">Још није упарен ниједан телефон. Упарите телефон за позиве, медије и Android Auto.</string>
+    <string name="car_bluetooth_action">Подешавања Bluetooth-а</string>
+    <string name="car_lockscreen_title">Заштитите свој профил</string>
+    <string name="car_lockscreen_set">Закључавање екрана је подешено.</string>
+    <string name="car_lockscreen_none">Ако желите, захтевајте PIN, шаблон или лозинку за откључавање профила.</string>
+    <string name="car_lockscreen_action_set">Подеси закључавање екрана</string>
+    <string name="car_lockscreen_action_change">Промени закључавање екрана</string>
+    <string name="car_google_title">Додајте свој Google налог</string>
+    <string name="car_google_added">Пријављени сте као %1$s.</string>
+    <string name="car_google_none">Потребно за Play продавницу и Android Auto.</string>
+    <string name="car_google_action">Додај налог</string>
+    <string name="car_profile_title">Како да вас зовемо?</string>
+    <string name="car_profile_name_hint">Ваше име</string>
+    <string name="car_units_title">Јединице</string>
+    <string name="car_units_distance">Удаљеност</string>
+    <string name="car_units_kilometers">Километри</string>
+    <string name="car_units_miles">Миље</string>
+    <string name="car_units_temperature">Температура</string>
+    <string name="car_units_celsius">Целзијус (°C)</string>
+    <string name="car_units_fahrenheit">Фаренхајт (°F)</string>
 </resources>

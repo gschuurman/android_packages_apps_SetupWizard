@@ -52,4 +52,32 @@
     <string name="theme_summary">Donker thema gebruikt een zwarte achtergrond om de batterij op sommige schermen langer mee te laten gaan</string>
     <string name="dark">Donker</string>
     <string name="light">Licht</string>
+
+    <!-- Automotive -->
+    <string name="car_network_title">Verbinden met wifi</string>
+    <string name="car_network_connected">Verbonden met %1$s.</string>
+    <string name="car_network_not_connected">Niet verbonden. Via wifi krijg je software-updates, de juiste tijd en onlinediensten.</string>
+    <string name="car_network_action">Wifi-instellingen</string>
+    <string name="car_bluetooth_title">Je telefoon koppelen</string>
+    <string name="car_bluetooth_paired">Gekoppeld: %1$s</string>
+    <string name="car_bluetooth_none">Nog geen telefoon gekoppeld. Koppel er een voor bellen, media en Android Auto.</string>
+    <string name="car_bluetooth_action">Bluetooth-instellingen</string>
+    <string name="car_lockscreen_title">Je profiel beveiligen</string>
+    <string name="car_lockscreen_set">Er is een schermvergrendeling ingesteld.</string>
+    <string name="car_lockscreen_none">Vereis optioneel een pincode, patroon of wachtwoord om je profiel te ontgrendelen.</string>
+    <string name="car_lockscreen_action_set">Schermvergrendeling instellen</string>
+    <string name="car_lockscreen_action_change">Schermvergrendeling wijzigen</string>
+    <string name="car_google_title">Je Google-account toevoegen</string>
+    <string name="car_google_added">Ingelogd als %1$s.</string>
+    <string name="car_google_none">Nodig voor de Play Store en Android Auto.</string>
+    <string name="car_google_action">Account toevoegen</string>
+    <string name="car_profile_title">Hoe mogen we je noemen?</string>
+    <string name="car_profile_name_hint">Je naam</string>
+    <string name="car_units_title">Eenheden</string>
+    <string name="car_units_distance">Afstand</string>
+    <string name="car_units_kilometers">Kilometers</string>
+    <string name="car_units_miles">Mijlen</string>
+    <string name="car_units_temperature">Temperatuur</string>
+    <string name="car_units_celsius">Celsius (°C)</string>
+    <string name="car_units_fahrenheit">Fahrenheit (°F)</string>
 </resources>

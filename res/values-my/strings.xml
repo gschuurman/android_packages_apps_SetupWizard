@@ -36,4 +36,32 @@
     <string name="gesture_navigation">လက်ဟန်ဖြင့် လမ်းညွှန်ခြင်း</string>
     <string name="navbar_navigation">ခလုတ် ၃ ခု ဖြင့် လမ်းညွှန်ခြင်း</string>
     <string name="hide_gesture_hint">လက်ဟန်ဖြင့် လမ်းညွှန်ခြင်းအကူကိုပိတ်မည်</string>
+
+    <!-- Automotive -->
+    <string name="car_network_title">Wi-Fi သို့ ချိတ်ဆက်ပါ</string>
+    <string name="car_network_connected">%1$s သို့ ချိတ်ဆက်ထားသည်။</string>
+    <string name="car_network_not_connected">ချိတ်ဆက်မထားပါ။ Wi-Fi ဖြင့် ဆော့ဖ်ဝဲအပ်ဒိတ်များ၊ မှန်ကန်သောအချိန်နှင့် အွန်လိုင်းဝန်ဆောင်မှုများ ရရှိပါသည်။</string>
+    <string name="car_network_action">Wi-Fi ဆက်တင်များ</string>
+    <string name="car_bluetooth_title">သင့်ဖုန်းကို တွဲချိတ်ပါ</string>
+    <string name="car_bluetooth_paired">တွဲချိတ်ထားသည်- %1$s</string>
+    <string name="car_bluetooth_none">ဖုန်းကို မတွဲချိတ်ရသေးပါ။ ဖုန်းခေါ်ဆိုမှု၊ မီဒီယာနှင့် Android Auto အတွက် တွဲချိတ်ပါ။</string>
+    <string name="car_bluetooth_action">ဘလူးတုသ် ဆက်တင်များ</string>
+    <string name="car_lockscreen_title">သင့်ပရိုဖိုင်ကို ကာကွယ်ပါ</string>
+    <string name="car_lockscreen_set">မျက်နှာပြင်လော့ခ် သတ်မှတ်ထားသည်။</string>
+    <string name="car_lockscreen_none">လိုလျှင် ပရိုဖိုင်ကို လော့ခ်ဖွင့်ရန် PIN၊ ပုံစံ သို့မဟုတ် စကားဝှက် တောင်းဆိုပါ။</string>
+    <string name="car_lockscreen_action_set">မျက်နှာပြင်လော့ခ် သတ်မှတ်ရန်</string>
+    <string name="car_lockscreen_action_change">မျက်နှာပြင်လော့ခ် ပြောင်းရန်</string>
+    <string name="car_google_title">သင့် Google အကောင့်ကို ထည့်ပါ</string>
+    <string name="car_google_added">%1$s အဖြစ် လက်မှတ်ထိုးဝင်ထားသည်။</string>
+    <string name="car_google_none">Play Store နှင့် Android Auto အတွက် လိုအပ်ပါသည်။</string>
+    <string name="car_google_action">အကောင့်ထည့်ရန်</string>
+    <string name="car_profile_title">သင့်ကို ဘယ်လိုခေါ်ရမလဲ။</string>
+    <string name="car_profile_name_hint">သင့်အမည်</string>
+    <string name="car_units_title">ယူနစ်များ</string>
+    <string name="car_units_distance">အကွာအဝေး</string>
+    <string name="car_units_kilometers">ကီလိုမီတာ</string>
+    <string name="car_units_miles">မိုင်</string>
+    <string name="car_units_temperature">အပူချိန်</string>
+    <string name="car_units_celsius">စင်တီဂရိတ် (°C)</string>
+    <string name="car_units_fahrenheit">ဖာရင်ဟိုက် (°F)</string>
 </resources>

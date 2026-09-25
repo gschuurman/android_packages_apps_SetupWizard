@@ -23,4 +23,32 @@
     <string name="setup_location">স্থান সেৱাসমূহ</string>
     <string name="location_access_summary">আপোনাৰ অৱস্থান তথ্য ব্যৱহাৰ কৰিবলৈ <b>অনুমতি বিচৰা এপ্প্‌বোৰক অনুমতি দিয়ক</b>। ইয়াত আপোনাৰ চলিত আৰু অতীতৰ অৱস্থান অন্তৰ্ভুক্ত থাকিব পাৰে।</string>
     <string name="services_os_nav_keys_label">হাৰ্ডৱেৰ কীবোৰৰ পৰিৱৰ্তে স্ক্ৰীণ <b>নেভিগেচন কীবোৰ ব্যৱহাৰ কৰক</b>।</string>
+
+    <!-- Automotive -->
+    <string name="car_network_title">ৱাই-ফাইৰ সৈতে সংযোগ কৰক</string>
+    <string name="car_network_connected">%1$sৰ সৈতে সংযোগ কৰা হৈছে।</string>
+    <string name="car_network_not_connected">সংযোগ কৰা হোৱা নাই। ৱাই-ফাইৰ জৰিয়তে আপুনি ছফ্টৱেৰ আপডে’ট, সঠিক সময় আৰু অনলাইন সেৱা পায়।</string>
+    <string name="car_network_action">ৱাই-ফাইৰ ছেটিং</string>
+    <string name="car_bluetooth_title">আপোনাৰ ফ’ন পেয়াৰ কৰক</string>
+    <string name="car_bluetooth_paired">পেয়াৰ কৰা হৈছে: %1$s</string>
+    <string name="car_bluetooth_none">এতিয়ালৈকে কোনো ফ’ন পেয়াৰ কৰা হোৱা নাই। কল, মিডিয়া আৰু Android Autoৰ বাবে এটা পেয়াৰ কৰক।</string>
+    <string name="car_bluetooth_action">ব্লুটুথৰ ছেটিং</string>
+    <string name="car_lockscreen_title">আপোনাৰ প্ৰ’ফাইল সুৰক্ষিত কৰক</string>
+    <string name="car_lockscreen_set">স্ক্ৰীন লক ছেট কৰা আছে।</string>
+    <string name="car_lockscreen_none">বিচাৰিলে প্ৰ’ফাইল আনলক কৰিবলৈ পিন, আৰ্হি বা পাছৱৰ্ড বিচাৰক।</string>
+    <string name="car_lockscreen_action_set">স্ক্ৰীন লক ছেট কৰক</string>
+    <string name="car_lockscreen_action_change">স্ক্ৰীন লক সলনি কৰক</string>
+    <string name="car_google_title">আপোনাৰ Google একাউণ্ট যোগ কৰক</string>
+    <string name="car_google_added">%1$s হিচাপে ছাইন ইন কৰা হৈছে।</string>
+    <string name="car_google_none">Play Store আৰু Android Autoৰ বাবে প্ৰয়োজনীয়।</string>
+    <string name="car_google_action">একাউণ্ট যোগ কৰক</string>
+    <string name="car_profile_title">আমি আপোনাক কি বুলি মাতিম?</string>
+    <string name="car_profile_name_hint">আপোনাৰ নাম</string>
+    <string name="car_units_title">একক</string>
+    <string name="car_units_distance">দূৰত্ব</string>
+    <string name="car_units_kilometers">কিলোমিটাৰ</string>
+    <string name="car_units_miles">মাইল</string>
+    <string name="car_units_temperature">উষ্ণতা</string>
+    <string name="car_units_celsius">চেলছিয়াছ (°C)</string>
+    <string name="car_units_fahrenheit">ফাৰেনহাইট (°F)</string>
 </resources>

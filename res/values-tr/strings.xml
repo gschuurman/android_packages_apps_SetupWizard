@@ -52,4 +52,32 @@
     <string name="theme_summary">Karanlık tema, siyah bir arka plan kullanarak bazı ekranlarda pilin daha uzun süre dayanmasına yardımcı olur</string>
     <string name="dark">Karanlık</string>
     <string name="light">Aydınlık</string>
+
+    <!-- Automotive -->
+    <string name="car_network_title">Kablosuz ağa bağlanın</string>
+    <string name="car_network_connected">%1$s ağına bağlandı.</string>
+    <string name="car_network_not_connected">Bağlı değil. Kablosuz ağ ile yazılım güncellemelerini, doğru saati ve çevrimiçi hizmetleri alırsınız.</string>
+    <string name="car_network_action">Kablosuz ağ ayarları</string>
+    <string name="car_bluetooth_title">Telefonunuzu eşleyin</string>
+    <string name="car_bluetooth_paired">Eşlendi: %1$s</string>
+    <string name="car_bluetooth_none">Henüz eşlenmiş telefon yok. Aramalar, medya ve Android Auto için bir telefon eşleyin.</string>
+    <string name="car_bluetooth_action">Bluetooth ayarları</string>
+    <string name="car_lockscreen_title">Profilinizi koruyun</string>
+    <string name="car_lockscreen_set">Ekran kilidi ayarlandı.</string>
+    <string name="car_lockscreen_none">İsteğe bağlı olarak profilinizin kilidini açmak için PIN, desen veya şifre isteyin.</string>
+    <string name="car_lockscreen_action_set">Ekran kilidini ayarla</string>
+    <string name="car_lockscreen_action_change">Ekran kilidini değiştir</string>
+    <string name="car_google_title">Google hesabınızı ekleyin</string>
+    <string name="car_google_added">%1$s olarak oturum açıldı.</string>
+    <string name="car_google_none">Play Store ve Android Auto için gereklidir.</string>
+    <string name="car_google_action">Hesap ekle</string>
+    <string name="car_profile_title">Size nasıl hitap edelim?</string>
+    <string name="car_profile_name_hint">Adınız</string>
+    <string name="car_units_title">Birimler</string>
+    <string name="car_units_distance">Mesafe</string>
+    <string name="car_units_kilometers">Kilometre</string>
+    <string name="car_units_miles">Mil</string>
+    <string name="car_units_temperature">Sıcaklık</string>
+    <string name="car_units_celsius">Santigrat (°C)</string>
+    <string name="car_units_fahrenheit">Fahrenhayt (°F)</string>
 </resources>

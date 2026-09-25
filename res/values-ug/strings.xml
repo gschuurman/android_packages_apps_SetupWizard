@@ -52,4 +52,32 @@
     <string name="theme_summary">قاراڭغۇ ئۆرنەك قارا تەگلىك ئىشلىتىپ بەزى ئېكرانلاردا توكداننىڭ سەرپىياتىنى ئازايتىدۇ</string>
     <string name="dark">قاراڭغۇ</string>
     <string name="light">يورۇق</string>
+
+    <!-- Automotive -->
+    <string name="car_network_title">Wi-Fi غا ئۇلىنىڭ</string>
+    <string name="car_network_connected">%1$s غا ئۇلاندى.</string>
+    <string name="car_network_not_connected">ئۇلانمىدى. Wi-Fi ئارقىلىق يۇمشاق دېتال يېڭىلانمىلىرى، توغرا ۋاقىت ۋە توردىكى مۇلازىمەتلەرگە ئېرىشىسىز.</string>
+    <string name="car_network_action">Wi-Fi تەڭشىكى</string>
+    <string name="car_bluetooth_title">تېلېفونىڭىزنى جۈپلەڭ</string>
+    <string name="car_bluetooth_paired">جۈپلەندى: %1$s</string>
+    <string name="car_bluetooth_none">تېخى ھېچقانداق تېلېفون جۈپلەنمىدى. تېلېفون، مېدىيا ۋە Android Auto ئۈچۈن بىرنى جۈپلەڭ.</string>
+    <string name="car_bluetooth_action">Bluetooth تەڭشىكى</string>
+    <string name="car_lockscreen_title">ئارخىپىڭىزنى قوغداڭ</string>
+    <string name="car_lockscreen_set">ئېكران قۇلۇپى تەڭشەلدى.</string>
+    <string name="car_lockscreen_none">خالىسىڭىز ئارخىپ قۇلۇپىنى ئېچىش ئۈچۈن PIN، ئەندىزە ياكى ئىم تەلەپ قىلىڭ.</string>
+    <string name="car_lockscreen_action_set">ئېكران قۇلۇپى تەڭشەش</string>
+    <string name="car_lockscreen_action_change">ئېكران قۇلۇپىنى ئۆزگەرتىش</string>
+    <string name="car_google_title">Google ھېساباتىڭىزنى قوشۇڭ</string>
+    <string name="car_google_added">%1$s سۈپىتىدە كىردىڭىز.</string>
+    <string name="car_google_none">Play Store ۋە Android Auto ئۈچۈن زۆرۈر.</string>
+    <string name="car_google_action">ھېسابات قوشۇش</string>
+    <string name="car_profile_title">سىزنى نېمە دەپ ئاتايلى؟</string>
+    <string name="car_profile_name_hint">ئىسمىڭىز</string>
+    <string name="car_units_title">بىرلىكلەر</string>
+    <string name="car_units_distance">ئارىلىق</string>
+    <string name="car_units_kilometers">كىلومېتىر</string>
+    <string name="car_units_miles">مىل</string>
+    <string name="car_units_temperature">تېمپېراتۇرا</string>
+    <string name="car_units_celsius">سېلسىيە (°C)</string>
+    <string name="car_units_fahrenheit">فارېنھېيت (°F)</string>
 </resources>

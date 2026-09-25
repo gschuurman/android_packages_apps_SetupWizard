@@ -29,4 +29,32 @@
     <string name="setup_services">คุณสมบัติ LineageOS</string>
     <string name="services_help_improve_cm">ช่วยปรับปรุง <xliff:g id="name" example="LineageOS">%s</xliff:g></string>
     <string name="services_os_nav_keys_label"><b>ใช้แถบนำทาง</b> แทนการใช้ปุ่มบนอุปกรณ์</string>
+
+    <!-- Automotive -->
+    <string name="car_network_title">เชื่อมต่อ Wi-Fi</string>
+    <string name="car_network_connected">เชื่อมต่อกับ %1$s แล้ว</string>
+    <string name="car_network_not_connected">ไม่ได้เชื่อมต่อ Wi-Fi ช่วยให้คุณได้รับการอัปเดตซอฟต์แวร์ เวลาที่ถูกต้อง และบริการออนไลน์</string>
+    <string name="car_network_action">การตั้งค่า Wi-Fi</string>
+    <string name="car_bluetooth_title">จับคู่โทรศัพท์ของคุณ</string>
+    <string name="car_bluetooth_paired">จับคู่แล้ว: %1$s</string>
+    <string name="car_bluetooth_none">ยังไม่ได้จับคู่โทรศัพท์ จับคู่โทรศัพท์เพื่อโทร ใช้สื่อ และใช้ Android Auto</string>
+    <string name="car_bluetooth_action">การตั้งค่าบลูทูธ</string>
+    <string name="car_lockscreen_title">ปกป้องโปรไฟล์ของคุณ</string>
+    <string name="car_lockscreen_set">ตั้งค่าการล็อกหน้าจอแล้ว</string>
+    <string name="car_lockscreen_none">เลือกกำหนดให้ใช้ PIN รูปแบบ หรือรหัสผ่านเพื่อปลดล็อกโปรไฟล์ได้</string>
+    <string name="car_lockscreen_action_set">ตั้งค่าการล็อกหน้าจอ</string>
+    <string name="car_lockscreen_action_change">เปลี่ยนการล็อกหน้าจอ</string>
+    <string name="car_google_title">เพิ่มบัญชี Google ของคุณ</string>
+    <string name="car_google_added">ลงชื่อเข้าใช้เป็น %1$s แล้ว</string>
+    <string name="car_google_none">จำเป็นสำหรับ Play Store และ Android Auto</string>
+    <string name="car_google_action">เพิ่มบัญชี</string>
+    <string name="car_profile_title">ให้เราเรียกคุณว่าอะไรดี</string>
+    <string name="car_profile_name_hint">ชื่อของคุณ</string>
+    <string name="car_units_title">หน่วย</string>
+    <string name="car_units_distance">ระยะทาง</string>
+    <string name="car_units_kilometers">กิโลเมตร</string>
+    <string name="car_units_miles">ไมล์</string>
+    <string name="car_units_temperature">อุณหภูมิ</string>
+    <string name="car_units_celsius">เซลเซียส (°C)</string>
+    <string name="car_units_fahrenheit">ฟาเรนไฮต์ (°F)</string>
 </resources>

@@ -27,4 +27,32 @@
     <string name="setup_services">LineageOS ವೈಶಿಷ್ಟ್ಯಗಳು</string>
     <string name="services_help_improve_cm"><xliff:g id="name" example="LineageOS">%s</xliff:g> ಸುಧಾರಿಸಲು ನೆರವಾಗು</string>
     <string name="services_os_nav_keys_label">ಯಂತ್ರಾಂಶ ಕೀಲಿಗಳ ಬದಲಾಗಿ <b>ಪರದೆಯ ಮೇಲಿನ ಸಂಚಾಲನೆ ಕೀಲಿಗಳನ್ನು ಉಪಯೋಗಿಸಿ</b>.</string>
+
+    <!-- Automotive -->
+    <string name="car_network_title">ವೈ-ಫೈಗೆ ಕನೆಕ್ಟ್ ಮಾಡಿ</string>
+    <string name="car_network_connected">%1$s ಗೆ ಕನೆಕ್ಟ್ ಆಗಿದೆ.</string>
+    <string name="car_network_not_connected">ಕನೆಕ್ಟ್ ಆಗಿಲ್ಲ. ವೈ-ಫೈ ಮೂಲಕ ನಿಮಗೆ ಸಾಫ್ಟ್‌ವೇರ್ ಅಪ್‌ಡೇಟ್‌ಗಳು, ಸರಿಯಾದ ಸಮಯ ಮತ್ತು ಆನ್‌ಲೈನ್ ಸೇವೆಗಳು ಸಿಗುತ್ತವೆ.</string>
+    <string name="car_network_action">ವೈ-ಫೈ ಸೆಟ್ಟಿಂಗ್‌ಗಳು</string>
+    <string name="car_bluetooth_title">ನಿಮ್ಮ ಫೋನ್ ಜೋಡಿಸಿ</string>
+    <string name="car_bluetooth_paired">ಜೋಡಿಸಲಾಗಿದೆ: %1$s</string>
+    <string name="car_bluetooth_none">ಇನ್ನೂ ಯಾವುದೇ ಫೋನ್ ಜೋಡಿಸಿಲ್ಲ. ಕರೆಗಳು, ಮೀಡಿಯಾ ಮತ್ತು Android Auto ಗಾಗಿ ಒಂದನ್ನು ಜೋಡಿಸಿ.</string>
+    <string name="car_bluetooth_action">ಬ್ಲೂಟೂತ್ ಸೆಟ್ಟಿಂಗ್‌ಗಳು</string>
+    <string name="car_lockscreen_title">ನಿಮ್ಮ ಪ್ರೊಫೈಲ್ ರಕ್ಷಿಸಿ</string>
+    <string name="car_lockscreen_set">ಸ್ಕ್ರೀನ್ ಲಾಕ್ ಹೊಂದಿಸಲಾಗಿದೆ.</string>
+    <string name="car_lockscreen_none">ಬೇಕಾದರೆ ಪ್ರೊಫೈಲ್ ಅನ್‌ಲಾಕ್ ಮಾಡಲು ಪಿನ್, ಪ್ಯಾಟರ್ನ್ ಅಥವಾ ಪಾಸ್‌ವರ್ಡ್ ಅಗತ್ಯಪಡಿಸಿ.</string>
+    <string name="car_lockscreen_action_set">ಸ್ಕ್ರೀನ್ ಲಾಕ್ ಹೊಂದಿಸಿ</string>
+    <string name="car_lockscreen_action_change">ಸ್ಕ್ರೀನ್ ಲಾಕ್ ಬದಲಿಸಿ</string>
+    <string name="car_google_title">ನಿಮ್ಮ Google ಖಾತೆ ಸೇರಿಸಿ</string>
+    <string name="car_google_added">%1$s ಆಗಿ ಸೈನ್ ಇನ್ ಮಾಡಲಾಗಿದೆ.</string>
+    <string name="car_google_none">Play Store ಮತ್ತು Android Auto ಗೆ ಅಗತ್ಯವಿದೆ.</string>
+    <string name="car_google_action">ಖಾತೆ ಸೇರಿಸಿ</string>
+    <string name="car_profile_title">ನಿಮ್ಮನ್ನು ಏನೆಂದು ಕರೆಯಬೇಕು?</string>
+    <string name="car_profile_name_hint">ನಿಮ್ಮ ಹೆಸರು</string>
+    <string name="car_units_title">ಘಟಕಗಳು</string>
+    <string name="car_units_distance">ದೂರ</string>
+    <string name="car_units_kilometers">ಕಿಲೋಮೀಟರ್</string>
+    <string name="car_units_miles">ಮೈಲಿ</string>
+    <string name="car_units_temperature">ತಾಪಮಾನ</string>
+    <string name="car_units_celsius">ಸೆಲ್ಸಿಯಸ್ (°C)</string>
+    <string name="car_units_fahrenheit">ಫ್ಯಾರನ್‌ಹೀಟ್ (°F)</string>
 </resources>

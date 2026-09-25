@@ -49,4 +49,32 @@
     <string name="theme_summary">L\'estilu «Escuridá» usa un fondu en prieto p\'ayudar a que la batería de los preseos con pantalles OLED dure más</string>
     <string name="dark">Escuridá</string>
     <string name="light">Claridá</string>
+
+    <!-- Automotive -->
+    <string name="car_network_title">Conectase a una Wi-Fi</string>
+    <string name="car_network_connected">Conectóse a %1$s.</string>
+    <string name="car_network_not_connected">Ensin conexón. La Wi-Fi da anovamientos de software, la hora correuta y servicios en llinia.</string>
+    <string name="car_network_action">Configuración de la Wi-Fi</string>
+    <string name="car_bluetooth_title">Empareyar el teléfonu</string>
+    <string name="car_bluetooth_paired">Empareyóse: %1$s</string>
+    <string name="car_bluetooth_none">Entá nun s\'empareyó nengún teléfonu. Empareya ún pa llamaes, conteníu multimedia y Android Auto.</string>
+    <string name="car_bluetooth_action">Configuración del Bluetooth</string>
+    <string name="car_lockscreen_title">Protexer el perfil</string>
+    <string name="car_lockscreen_set">Hai un bloquéu de pantalla configuráu.</string>
+    <string name="car_lockscreen_none">Opcionalmente, pidi un PIN, un patrón o una contraseña pa desbloquiar el perfil.</string>
+    <string name="car_lockscreen_action_set">Configurar el bloquéu de pantalla</string>
+    <string name="car_lockscreen_action_change">Camudar el bloquéu de pantalla</string>
+    <string name="car_google_title">Amestar la cuenta de Google</string>
+    <string name="car_google_added">Aniciesti la sesión como %1$s.</string>
+    <string name="car_google_none">Ye necesaria pa Play Store y Android Auto.</string>
+    <string name="car_google_action">Amestar una cuenta</string>
+    <string name="car_profile_title">¿Cómo te llamamos?</string>
+    <string name="car_profile_name_hint">El to nome</string>
+    <string name="car_units_title">Unidaes</string>
+    <string name="car_units_distance">Distancia</string>
+    <string name="car_units_kilometers">Quilómetros</string>
+    <string name="car_units_miles">Milles</string>
+    <string name="car_units_temperature">Temperatura</string>
+    <string name="car_units_celsius">Celsius (°C)</string>
+    <string name="car_units_fahrenheit">Fahrenheit (°F)</string>
 </resources>

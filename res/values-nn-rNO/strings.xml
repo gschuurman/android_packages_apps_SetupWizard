@@ -52,4 +52,32 @@
     <string name="theme_summary">Mørkt tema brukar svart bakgrunn for å spara straum på enkelte skjermar</string>
     <string name="dark">Mørkt</string>
     <string name="light">Lyst</string>
+
+    <!-- Automotive -->
+    <string name="car_network_title">Kopla til Wi-Fi</string>
+    <string name="car_network_connected">Kopla til %1$s.</string>
+    <string name="car_network_not_connected">Ikkje tilkopla. Wi-Fi gjev deg programvareoppdateringar, rett klokkeslett og nettenester.</string>
+    <string name="car_network_action">Wi-Fi-innstillingar</string>
+    <string name="car_bluetooth_title">Kopla til telefonen din</string>
+    <string name="car_bluetooth_paired">Tilkopla: %1$s</string>
+    <string name="car_bluetooth_none">Ingen telefon er tilkopla enno. Kopla til ein for samtalar, media og Android Auto.</string>
+    <string name="car_bluetooth_action">Bluetooth-innstillingar</string>
+    <string name="car_lockscreen_title">Vern profilen din</string>
+    <string name="car_lockscreen_set">Ein skjermlås er sett.</string>
+    <string name="car_lockscreen_none">Krev eventuelt ein PIN-kode, eit mønster eller eit passord for å låsa opp profilen din.</string>
+    <string name="car_lockscreen_action_set">Set skjermlås</string>
+    <string name="car_lockscreen_action_change">Endra skjermlås</string>
+    <string name="car_google_title">Legg til Google-kontoen din</string>
+    <string name="car_google_added">Logga på som %1$s.</string>
+    <string name="car_google_none">Krevst for Play Butikk og Android Auto.</string>
+    <string name="car_google_action">Legg til konto</string>
+    <string name="car_profile_title">Kva skal vi kalla deg?</string>
+    <string name="car_profile_name_hint">Namnet ditt</string>
+    <string name="car_units_title">Einingar</string>
+    <string name="car_units_distance">Avstand</string>
+    <string name="car_units_kilometers">Kilometer</string>
+    <string name="car_units_miles">Engelske mil</string>
+    <string name="car_units_temperature">Temperatur</string>
+    <string name="car_units_celsius">Celsius (°C)</string>
+    <string name="car_units_fahrenheit">Fahrenheit (°F)</string>
 </resources>

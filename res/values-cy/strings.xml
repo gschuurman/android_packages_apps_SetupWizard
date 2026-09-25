@@ -48,4 +48,32 @@
     <string name="hide_gesture_hint">Cuddio hintiau llywio ag ystumiau</string>
     <string name="theme_summary">Mae\'r thema dywyll yn defnyddio cefndir du i\'r batri aros yn fyw yn hirach gyda rhai sgriniau</string>
     <string name="dark">Tywyll</string>
+
+    <!-- Automotive -->
+    <string name="car_network_title">Cysylltu â Wi-Fi</string>
+    <string name="car_network_connected">Wedi cysylltu â %1$s.</string>
+    <string name="car_network_not_connected">Heb gysylltu. Mae Wi-Fi yn rhoi diweddariadau meddalwedd, yr amser cywir a gwasanaethau ar-lein i chi.</string>
+    <string name="car_network_action">Gosodiadau Wi-Fi</string>
+    <string name="car_bluetooth_title">Paru eich ffôn</string>
+    <string name="car_bluetooth_paired">Wedi paru: %1$s</string>
+    <string name="car_bluetooth_none">Dim ffôn wedi\'i baru eto. Parwch un ar gyfer galwadau, cyfryngau ac Android Auto.</string>
+    <string name="car_bluetooth_action">Gosodiadau Bluetooth</string>
+    <string name="car_lockscreen_title">Diogelu eich proffil</string>
+    <string name="car_lockscreen_set">Mae clo sgrin wedi\'i osod.</string>
+    <string name="car_lockscreen_none">Gallwch fynnu PIN, patrwm neu gyfrinair i ddatgloi eich proffil.</string>
+    <string name="car_lockscreen_action_set">Gosod clo sgrin</string>
+    <string name="car_lockscreen_action_change">Newid clo sgrin</string>
+    <string name="car_google_title">Ychwanegu eich cyfrif Google</string>
+    <string name="car_google_added">Wedi mewngofnodi fel %1$s.</string>
+    <string name="car_google_none">Angenrheidiol ar gyfer Play Store ac Android Auto.</string>
+    <string name="car_google_action">Ychwanegu cyfrif</string>
+    <string name="car_profile_title">Beth ddylen ni eich galw?</string>
+    <string name="car_profile_name_hint">Eich enw</string>
+    <string name="car_units_title">Unedau</string>
+    <string name="car_units_distance">Pellter</string>
+    <string name="car_units_kilometers">Cilometrau</string>
+    <string name="car_units_miles">Milltiroedd</string>
+    <string name="car_units_temperature">Tymheredd</string>
+    <string name="car_units_celsius">Celsius (°C)</string>
+    <string name="car_units_fahrenheit">Fahrenheit (°F)</string>
 </resources>

@@ -52,4 +52,32 @@
     <string name="theme_summary">طرح زمینه تیره از پس‌زمینه سیاه استفاده می‌کند تا باتری را برای مدت طولانی‌تری در برخی از صفحه‌ها زنده نگه دارد</string>
     <string name="dark">تاریک</string>
     <string name="light">روشن</string>
+
+    <!-- Automotive -->
+    <string name="car_network_title">اتصال به Wi-Fi</string>
+    <string name="car_network_connected">به %1$s متصل است.</string>
+    <string name="car_network_not_connected">متصل نیست. از طریق Wi-Fi به‌روزرسانی‌های نرم‌افزار، زمان دقیق و خدمات آنلاین را دریافت می‌کنید.</string>
+    <string name="car_network_action">تنظیمات Wi-Fi</string>
+    <string name="car_bluetooth_title">تلفنتان را مرتبط کنید</string>
+    <string name="car_bluetooth_paired">مرتبط‌شده: %1$s</string>
+    <string name="car_bluetooth_none">هنوز هیچ تلفنی مرتبط نشده است. یک تلفن برای تماس، رسانه و Android Auto مرتبط کنید.</string>
+    <string name="car_bluetooth_action">تنظیمات بلوتوث</string>
+    <string name="car_lockscreen_title">از نمایه‌تان محافظت کنید</string>
+    <string name="car_lockscreen_set">قفل صفحه تنظیم شده است.</string>
+    <string name="car_lockscreen_none">در صورت تمایل، برای باز کردن قفل نمایه پین، الگو یا گذرواژه درخواست کنید.</string>
+    <string name="car_lockscreen_action_set">تنظیم قفل صفحه</string>
+    <string name="car_lockscreen_action_change">تغییر قفل صفحه</string>
+    <string name="car_google_title">حساب Google خود را اضافه کنید</string>
+    <string name="car_google_added">با نام %1$s وارد شده‌اید.</string>
+    <string name="car_google_none">برای Play Store و Android Auto لازم است.</string>
+    <string name="car_google_action">افزودن حساب</string>
+    <string name="car_profile_title">شما را چه صدا کنیم؟</string>
+    <string name="car_profile_name_hint">نام شما</string>
+    <string name="car_units_title">واحدها</string>
+    <string name="car_units_distance">مسافت</string>
+    <string name="car_units_kilometers">کیلومتر</string>
+    <string name="car_units_miles">مایل</string>
+    <string name="car_units_temperature">دما</string>
+    <string name="car_units_celsius">سلسیوس (°C)</string>
+    <string name="car_units_fahrenheit">فارنهایت (°F)</string>
 </resources>

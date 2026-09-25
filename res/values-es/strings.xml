@@ -52,4 +52,32 @@
     <string name="theme_summary">El tema oscuro utiliza un fondo negro para que la batería dure más en algunas pantallas</string>
     <string name="dark">Oscuro</string>
     <string name="light">Claro</string>
+
+    <!-- Automotive -->
+    <string name="car_network_title">Conectarse a una red Wi-Fi</string>
+    <string name="car_network_connected">Conectado a %1$s.</string>
+    <string name="car_network_not_connected">Sin conexión. El Wi-Fi te proporciona actualizaciones de software, la hora correcta y servicios en línea.</string>
+    <string name="car_network_action">Ajustes de Wi-Fi</string>
+    <string name="car_bluetooth_title">Vincular tu teléfono</string>
+    <string name="car_bluetooth_paired">Vinculado: %1$s</string>
+    <string name="car_bluetooth_none">Todavía no hay ningún teléfono vinculado. Vincula uno para llamadas, contenido multimedia y Android Auto.</string>
+    <string name="car_bluetooth_action">Ajustes de Bluetooth</string>
+    <string name="car_lockscreen_title">Proteger tu perfil</string>
+    <string name="car_lockscreen_set">Hay un bloqueo de pantalla configurado.</string>
+    <string name="car_lockscreen_none">Opcionalmente, solicita un PIN, un patrón o una contraseña para desbloquear tu perfil.</string>
+    <string name="car_lockscreen_action_set">Configurar bloqueo de pantalla</string>
+    <string name="car_lockscreen_action_change">Cambiar bloqueo de pantalla</string>
+    <string name="car_google_title">Añadir tu cuenta de Google</string>
+    <string name="car_google_added">Sesión iniciada como %1$s.</string>
+    <string name="car_google_none">Necesaria para Play Store y Android Auto.</string>
+    <string name="car_google_action">Añadir cuenta</string>
+    <string name="car_profile_title">¿Cómo quieres que te llamemos?</string>
+    <string name="car_profile_name_hint">Tu nombre</string>
+    <string name="car_units_title">Unidades</string>
+    <string name="car_units_distance">Distancia</string>
+    <string name="car_units_kilometers">Kilómetros</string>
+    <string name="car_units_miles">Millas</string>
+    <string name="car_units_temperature">Temperatura</string>
+    <string name="car_units_celsius">Celsius (°C)</string>
+    <string name="car_units_fahrenheit">Fahrenheit (°F)</string>
 </resources>

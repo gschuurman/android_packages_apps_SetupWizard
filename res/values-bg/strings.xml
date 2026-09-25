@@ -52,4 +52,32 @@
     <string name="theme_summary">Тъмна тема използва черен фон, за да пести батерия при някои екрани</string>
     <string name="dark">Тъмен</string>
     <string name="light">Светъл</string>
+
+    <!-- Automotive -->
+    <string name="car_network_title">Свържете се с Wi-Fi</string>
+    <string name="car_network_connected">Свързано с %1$s.</string>
+    <string name="car_network_not_connected">Няма връзка. Чрез Wi-Fi получавате софтуерни актуализации, точния час и онлайн услуги.</string>
+    <string name="car_network_action">Настройки за Wi-Fi</string>
+    <string name="car_bluetooth_title">Сдвоете телефона си</string>
+    <string name="car_bluetooth_paired">Сдвоено: %1$s</string>
+    <string name="car_bluetooth_none">Все още няма сдвоен телефон. Сдвоете такъв за обаждания, мултимедия и Android Auto.</string>
+    <string name="car_bluetooth_action">Настройки за Bluetooth</string>
+    <string name="car_lockscreen_title">Защитете профила си</string>
+    <string name="car_lockscreen_set">Зададено е заключване на екрана.</string>
+    <string name="car_lockscreen_none">По желание изисквайте ПИН, фигура или парола за отключване на профила.</string>
+    <string name="car_lockscreen_action_set">Задаване на заключване на екрана</string>
+    <string name="car_lockscreen_action_change">Промяна на заключването на екрана</string>
+    <string name="car_google_title">Добавете профила си в Google</string>
+    <string name="car_google_added">Влезли сте като %1$s.</string>
+    <string name="car_google_none">Необходим е за Google Play Магазин и Android Auto.</string>
+    <string name="car_google_action">Добавяне на профил</string>
+    <string name="car_profile_title">Как да ви наричаме?</string>
+    <string name="car_profile_name_hint">Вашето име</string>
+    <string name="car_units_title">Мерни единици</string>
+    <string name="car_units_distance">Разстояние</string>
+    <string name="car_units_kilometers">Километри</string>
+    <string name="car_units_miles">Мили</string>
+    <string name="car_units_temperature">Температура</string>
+    <string name="car_units_celsius">Целзий (°C)</string>
+    <string name="car_units_fahrenheit">Фаренхайт (°F)</string>
 </resources>

@@ -52,4 +52,32 @@
     <string name="theme_summary">ڕوکاری تاریک پاشبنەمای ڕەش بەکاردەهێنێت بۆ کەمکردنەوەی بەکارهێنانی باتری لە هەندێک جۆری ڕوونمادا</string>
     <string name="dark">تاریک</string>
     <string name="light">ڕووناک</string>
+
+    <!-- Automotive -->
+    <string name="car_network_title">پەیوەندی بە Wi-Fi بکە</string>
+    <string name="car_network_connected">پەیوەستە بە %1$s.</string>
+    <string name="car_network_not_connected">پەیوەست نییە. لە ڕێگەی Wi-Fi نوێکارییەکانی نەرمەکاڵا، کاتی دروست و خزمەتگوزارییە ئۆنلاینەکان وەردەگریت.</string>
+    <string name="car_network_action">ڕێکخستنەکانی Wi-Fi</string>
+    <string name="car_bluetooth_title">تەلەفۆنەکەت جووت بکە</string>
+    <string name="car_bluetooth_paired">جووتکراو: %1$s</string>
+    <string name="car_bluetooth_none">هێشتا هیچ تەلەفۆنێک جووت نەکراوە. یەکێک بۆ پەیوەندی، میدیا و Android Auto جووت بکە.</string>
+    <string name="car_bluetooth_action">ڕێکخستنەکانی بلووتوس</string>
+    <string name="car_lockscreen_title">پرۆفایلەکەت بپارێزە</string>
+    <string name="car_lockscreen_set">قفڵی شاشە دانراوە.</string>
+    <string name="car_lockscreen_none">ئەگەر بتەوێت، PIN، نەخشە یان وشەی نهێنی بۆ کردنەوەی پرۆفایلەکەت داوا بکە.</string>
+    <string name="car_lockscreen_action_set">دانانی قفڵی شاشە</string>
+    <string name="car_lockscreen_action_change">گۆڕینی قفڵی شاشە</string>
+    <string name="car_google_title">هەژماری Googleـەکەت زیاد بکە</string>
+    <string name="car_google_added">چوویتە ژوورەوە وەک %1$s.</string>
+    <string name="car_google_none">پێویستە بۆ Play Store و Android Auto.</string>
+    <string name="car_google_action">زیادکردنی هەژمار</string>
+    <string name="car_profile_title">چیت پێ بڵێین؟</string>
+    <string name="car_profile_name_hint">ناوەکەت</string>
+    <string name="car_units_title">یەکەکان</string>
+    <string name="car_units_distance">دووری</string>
+    <string name="car_units_kilometers">کیلۆمەتر</string>
+    <string name="car_units_miles">میل</string>
+    <string name="car_units_temperature">پلەی گەرمی</string>
+    <string name="car_units_celsius">سیلیزی (°C)</string>
+    <string name="car_units_fahrenheit">فەهرەنهایت (°F)</string>
 </resources>

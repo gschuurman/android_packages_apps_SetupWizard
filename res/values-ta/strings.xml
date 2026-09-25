@@ -52,4 +52,32 @@
     <string name="theme_summary">இருள் தோற்றம், சில திரைகளில் மின்கலம் நீண்ட நேரம் நீடிக்கும் வகையில், கருப்புப் பின்னணியைப் பயன்படுத்துகிறது</string>
     <string name="dark">இருள்</string>
     <string name="light">வெளிர்</string>
+
+    <!-- Automotive -->
+    <string name="car_network_title">வைஃபையுடன் இணைக்கவும்</string>
+    <string name="car_network_connected">%1$s உடன் இணைக்கப்பட்டது.</string>
+    <string name="car_network_not_connected">இணைக்கப்படவில்லை. வைஃபை மூலம் மென்பொருள் புதுப்பிப்புகள், சரியான நேரம், ஆன்லைன் சேவைகள் கிடைக்கும்.</string>
+    <string name="car_network_action">வைஃபை அமைப்புகள்</string>
+    <string name="car_bluetooth_title">உங்கள் மொபைலை இணைக்கவும்</string>
+    <string name="car_bluetooth_paired">இணைக்கப்பட்டது: %1$s</string>
+    <string name="car_bluetooth_none">இன்னும் எந்த மொபைலும் இணைக்கப்படவில்லை. அழைப்புகள், மீடியா, Android Auto ஆகியவற்றுக்கு ஒன்றை இணைக்கவும்.</string>
+    <string name="car_bluetooth_action">புளூடூத் அமைப்புகள்</string>
+    <string name="car_lockscreen_title">உங்கள் சுயவிவரத்தைப் பாதுகாக்கவும்</string>
+    <string name="car_lockscreen_set">திரைப் பூட்டு அமைக்கப்பட்டுள்ளது.</string>
+    <string name="car_lockscreen_none">விரும்பினால், சுயவிவரத்தைத் திறக்க பின், பேட்டர்ன் அல்லது கடவுச்சொல்லைக் கேட்கவும்.</string>
+    <string name="car_lockscreen_action_set">திரைப் பூட்டை அமை</string>
+    <string name="car_lockscreen_action_change">திரைப் பூட்டை மாற்று</string>
+    <string name="car_google_title">உங்கள் Google கணக்கைச் சேர்க்கவும்</string>
+    <string name="car_google_added">%1$s ஆக உள்நுழைந்துள்ளீர்கள்.</string>
+    <string name="car_google_none">Play Store, Android Auto ஆகியவற்றுக்குத் தேவை.</string>
+    <string name="car_google_action">கணக்கைச் சேர்</string>
+    <string name="car_profile_title">உங்களை எப்படி அழைக்கலாம்?</string>
+    <string name="car_profile_name_hint">உங்கள் பெயர்</string>
+    <string name="car_units_title">அலகுகள்</string>
+    <string name="car_units_distance">தூரம்</string>
+    <string name="car_units_kilometers">கிலோமீட்டர்</string>
+    <string name="car_units_miles">மைல்</string>
+    <string name="car_units_temperature">வெப்பநிலை</string>
+    <string name="car_units_celsius">செல்சியஸ் (°C)</string>
+    <string name="car_units_fahrenheit">ஃபாரன்ஹீட் (°F)</string>
 </resources>

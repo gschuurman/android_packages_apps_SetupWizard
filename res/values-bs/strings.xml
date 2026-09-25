@@ -6,4 +6,32 @@
 -->
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <string name="services_help_improve_cm">Pomozite poboljšati <xliff:g id="name" example="LineageOS">%s</xliff:g></string>
+
+    <!-- Automotive -->
+    <string name="car_network_title">Povezivanje na WiFi</string>
+    <string name="car_network_connected">Povezano s mrežom %1$s.</string>
+    <string name="car_network_not_connected">Nije povezano. Putem WiFi-ja dobivate ažuriranja softvera, tačno vrijeme i online usluge.</string>
+    <string name="car_network_action">Postavke WiFi-ja</string>
+    <string name="car_bluetooth_title">Uparite telefon</string>
+    <string name="car_bluetooth_paired">Upareno: %1$s</string>
+    <string name="car_bluetooth_none">Još nije uparen nijedan telefon. Uparite telefon za pozive, medije i Android Auto.</string>
+    <string name="car_bluetooth_action">Postavke Bluetootha</string>
+    <string name="car_lockscreen_title">Zaštitite svoj profil</string>
+    <string name="car_lockscreen_set">Zaključavanje ekrana je postavljeno.</string>
+    <string name="car_lockscreen_none">Po želji zahtijevajte PIN, uzorak ili lozinku za otključavanje profila.</string>
+    <string name="car_lockscreen_action_set">Postavi zaključavanje ekrana</string>
+    <string name="car_lockscreen_action_change">Promijeni zaključavanje ekrana</string>
+    <string name="car_google_title">Dodajte svoj Google račun</string>
+    <string name="car_google_added">Prijavljeni ste kao %1$s.</string>
+    <string name="car_google_none">Potrebno za Play Trgovinu i Android Auto.</string>
+    <string name="car_google_action">Dodaj račun</string>
+    <string name="car_profile_title">Kako da vas zovemo?</string>
+    <string name="car_profile_name_hint">Vaše ime</string>
+    <string name="car_units_title">Jedinice</string>
+    <string name="car_units_distance">Udaljenost</string>
+    <string name="car_units_kilometers">Kilometri</string>
+    <string name="car_units_miles">Milje</string>
+    <string name="car_units_temperature">Temperatura</string>
+    <string name="car_units_celsius">Celzijus (°C)</string>
+    <string name="car_units_fahrenheit">Fahrenheit (°F)</string>
 </resources>

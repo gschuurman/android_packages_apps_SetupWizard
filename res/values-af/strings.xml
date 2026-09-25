@@ -26,4 +26,32 @@
     <string name="location_access_summary"><b>Laat programme toe wat jou toestemming gevra het</b> om jou ligging inligting te gebruik. Dit kan jou huidige ligging en plekke asook liggings en plekke uit die verlede insluit.</string>
     <string name="setup_services">LineageOS kenmerke</string>
     <string name="services_os_nav_keys_label"><b>Gebruik skerm navigasie sleutels</b> in plaas van hardeware sleutels.</string>
+
+    <!-- Automotive -->
+    <string name="car_network_title">Koppel aan Wi-Fi</string>
+    <string name="car_network_connected">Gekoppel aan %1$s.</string>
+    <string name="car_network_not_connected">Nie gekoppel nie. Deur Wi-Fi kry jy sagteware-opdaterings, die korrekte tyd en aanlyn dienste.</string>
+    <string name="car_network_action">Wi-Fi-instellings</string>
+    <string name="car_bluetooth_title">Bind jou foon saam</string>
+    <string name="car_bluetooth_paired">Saamgebind: %1$s</string>
+    <string name="car_bluetooth_none">Nog geen foon is saamgebind nie. Bind een saam vir oproepe, media en Android Auto.</string>
+    <string name="car_bluetooth_action">Bluetooth-instellings</string>
+    <string name="car_lockscreen_title">Beskerm jou profiel</string>
+    <string name="car_lockscreen_set">\'n Skermslot is gestel.</string>
+    <string name="car_lockscreen_none">Vereis opsioneel \'n PIN, patroon of wagwoord om jou profiel te ontsluit.</string>
+    <string name="car_lockscreen_action_set">Stel skermslot</string>
+    <string name="car_lockscreen_action_change">Verander skermslot</string>
+    <string name="car_google_title">Voeg jou Google-rekening by</string>
+    <string name="car_google_added">Aangemeld as %1$s.</string>
+    <string name="car_google_none">Nodig vir Play Winkel en Android Auto.</string>
+    <string name="car_google_action">Voeg rekening by</string>
+    <string name="car_profile_title">Wat moet ons jou noem?</string>
+    <string name="car_profile_name_hint">Jou naam</string>
+    <string name="car_units_title">Eenhede</string>
+    <string name="car_units_distance">Afstand</string>
+    <string name="car_units_kilometers">Kilometer</string>
+    <string name="car_units_miles">Myl</string>
+    <string name="car_units_temperature">Temperatuur</string>
+    <string name="car_units_celsius">Celsius (°C)</string>
+    <string name="car_units_fahrenheit">Fahrenheit (°F)</string>
 </resources>

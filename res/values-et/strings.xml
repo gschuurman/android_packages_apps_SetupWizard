@@ -27,4 +27,32 @@
     <string name="update_recovery_setting">Uuenda Lineage Recoveryt koos OSiga</string>
     <string name="services_help_improve_cm">Aita parendada <xliff:g id="name" example="LineageOS">%s</xliff:g>i</string>
     <string name="services_os_nav_keys_label"><b>Kasuta ekraanil olevaid navigeerimisklahve</b> riistvaraliste nuppude asemel.</string>
+
+    <!-- Automotive -->
+    <string name="car_network_title">Loo WiFi-ühendus</string>
+    <string name="car_network_connected">Ühendatud võrguga %1$s.</string>
+    <string name="car_network_not_connected">Pole ühendatud. WiFi kaudu saad tarkvaravärskendused, õige kellaaja ja võrguteenused.</string>
+    <string name="car_network_action">WiFi seaded</string>
+    <string name="car_bluetooth_title">Seo oma telefon</string>
+    <string name="car_bluetooth_paired">Seotud: %1$s</string>
+    <string name="car_bluetooth_none">Ühtegi telefoni pole veel seotud. Seo telefon kõnede, meedia ja Android Auto jaoks.</string>
+    <string name="car_bluetooth_action">Bluetoothi seaded</string>
+    <string name="car_lockscreen_title">Kaitse oma profiili</string>
+    <string name="car_lockscreen_set">Ekraanilukk on määratud.</string>
+    <string name="car_lockscreen_none">Soovi korral nõua profiili avamiseks PIN-koodi, mustrit või parooli.</string>
+    <string name="car_lockscreen_action_set">Määra ekraanilukk</string>
+    <string name="car_lockscreen_action_change">Muuda ekraanilukku</string>
+    <string name="car_google_title">Lisa oma Google\'i konto</string>
+    <string name="car_google_added">Sisse logitud kasutajana %1$s.</string>
+    <string name="car_google_none">Vajalik Play poe ja Android Auto jaoks.</string>
+    <string name="car_google_action">Lisa konto</string>
+    <string name="car_profile_title">Kuidas me sind kutsume?</string>
+    <string name="car_profile_name_hint">Sinu nimi</string>
+    <string name="car_units_title">Ühikud</string>
+    <string name="car_units_distance">Kaugus</string>
+    <string name="car_units_kilometers">Kilomeetrid</string>
+    <string name="car_units_miles">Miilid</string>
+    <string name="car_units_temperature">Temperatuur</string>
+    <string name="car_units_celsius">Celsius (°C)</string>
+    <string name="car_units_fahrenheit">Fahrenheit (°F)</string>
 </resources>

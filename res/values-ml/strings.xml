@@ -23,4 +23,32 @@
     <string name="setup_location">ലൊക്കേഷൻ സേവനങ്ങൾ</string>
     <string name="location_access_summary"><b>നിങ്ങളുടെ സ്ഥാനം വിവരങ്ങൾ ഉപയോഗിക്കാൻ നിങ്ങളുടെ അനുമതി ആവശ്യപ്പെടുന്ന</b> ആപ്ലിക്കേഷനുകളെ അനുവദിക്കുക. ഇതില്‍ നിങ്ങളുടെ നിലവിലെ സ്ഥാനവും മുമ്പത്തെ ലൊക്കേഷനുകളും ഉൾപ്പെട്ടേക്കാം.</string>
     <string name="services_os_nav_keys_label">ഹാര്‍ഡ്‌വെയര്‍ കീകൾക്ക് പകരം സ്ക്രീൻ <b>നാവിഗേഷൻ കീകൾ ഉപയോഗിക്കുക.</b></string>
+
+    <!-- Automotive -->
+    <string name="car_network_title">വൈഫൈയിലേക്ക് കണക്റ്റ് ചെയ്യുക</string>
+    <string name="car_network_connected">%1$s-ലേക്ക് കണക്റ്റ് ചെയ്തു.</string>
+    <string name="car_network_not_connected">കണക്റ്റ് ചെയ്തിട്ടില്ല. വൈഫൈ വഴി നിങ്ങൾക്ക് സോഫ്റ്റ്‌വെയർ അപ്ഡേറ്റുകളും ശരിയായ സമയവും ഓൺലൈൻ സേവനങ്ങളും ലഭിക്കും.</string>
+    <string name="car_network_action">വൈഫൈ ക്രമീകരണം</string>
+    <string name="car_bluetooth_title">നിങ്ങളുടെ ഫോൺ ജോടിയാക്കുക</string>
+    <string name="car_bluetooth_paired">ജോടിയാക്കി: %1$s</string>
+    <string name="car_bluetooth_none">ഇതുവരെ ഒരു ഫോണും ജോടിയാക്കിയിട്ടില്ല. കോളുകൾക്കും മീഡിയയ്ക്കും Android Auto-യ്ക്കുമായി ഒന്ന് ജോടിയാക്കുക.</string>
+    <string name="car_bluetooth_action">Bluetooth ക്രമീകരണം</string>
+    <string name="car_lockscreen_title">നിങ്ങളുടെ പ്രൊഫൈൽ പരിരക്ഷിക്കുക</string>
+    <string name="car_lockscreen_set">ഒരു സ്ക്രീൻ ലോക്ക് സജ്ജീകരിച്ചിട്ടുണ്ട്.</string>
+    <string name="car_lockscreen_none">വേണമെങ്കിൽ പ്രൊഫൈൽ അൺലോക്ക് ചെയ്യാൻ പിൻ, പാറ്റേൺ അല്ലെങ്കിൽ പാസ്‌വേഡ് ആവശ്യപ്പെടുക.</string>
+    <string name="car_lockscreen_action_set">സ്ക്രീൻ ലോക്ക് സജ്ജീകരിക്കുക</string>
+    <string name="car_lockscreen_action_change">സ്ക്രീൻ ലോക്ക് മാറ്റുക</string>
+    <string name="car_google_title">നിങ്ങളുടെ Google അക്കൗണ്ട് ചേർക്കുക</string>
+    <string name="car_google_added">%1$s ആയി സൈൻ ഇൻ ചെയ്തു.</string>
+    <string name="car_google_none">Play Store-നും Android Auto-യ്ക്കും ആവശ്യമാണ്.</string>
+    <string name="car_google_action">അക്കൗണ്ട് ചേർക്കുക</string>
+    <string name="car_profile_title">ഞങ്ങൾ നിങ്ങളെ എന്ത് വിളിക്കണം?</string>
+    <string name="car_profile_name_hint">നിങ്ങളുടെ പേര്</string>
+    <string name="car_units_title">യൂണിറ്റുകൾ</string>
+    <string name="car_units_distance">ദൂരം</string>
+    <string name="car_units_kilometers">കിലോമീറ്റർ</string>
+    <string name="car_units_miles">മൈൽ</string>
+    <string name="car_units_temperature">താപനില</string>
+    <string name="car_units_celsius">സെൽഷ്യസ് (°C)</string>
+    <string name="car_units_fahrenheit">ഫാരൻഹീറ്റ് (°F)</string>
 </resources>

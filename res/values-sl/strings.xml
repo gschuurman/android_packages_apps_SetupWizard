@@ -52,4 +52,32 @@
     <string name="theme_summary">Temna tema uporablja črno ozadje za pomoč pri varčevanju z baterijo na nekaterih zaslonih</string>
     <string name="dark">Temna</string>
     <string name="light">Svetla</string>
+
+    <!-- Automotive -->
+    <string name="car_network_title">Povezava z omrežjem Wi-Fi</string>
+    <string name="car_network_connected">Povezano z %1$s.</string>
+    <string name="car_network_not_connected">Ni povezave. Prek omrežja Wi-Fi dobite posodobitve programske opreme, pravilen čas in spletne storitve.</string>
+    <string name="car_network_action">Nastavitve Wi-Fi</string>
+    <string name="car_bluetooth_title">Seznanite telefon</string>
+    <string name="car_bluetooth_paired">Seznanjeno: %1$s</string>
+    <string name="car_bluetooth_none">Noben telefon še ni seznanjen. Seznanite telefon za klice, predstavnost in Android Auto.</string>
+    <string name="car_bluetooth_action">Nastavitve Bluetooth</string>
+    <string name="car_lockscreen_title">Zaščitite svoj profil</string>
+    <string name="car_lockscreen_set">Zaklepanje zaslona je nastavljeno.</string>
+    <string name="car_lockscreen_none">Po želji zahtevajte PIN, vzorec ali geslo za odklepanje profila.</string>
+    <string name="car_lockscreen_action_set">Nastavi zaklepanje zaslona</string>
+    <string name="car_lockscreen_action_change">Spremeni zaklepanje zaslona</string>
+    <string name="car_google_title">Dodajte svoj Google Račun</string>
+    <string name="car_google_added">Prijavljeni kot %1$s.</string>
+    <string name="car_google_none">Potrebno za Trgovino Play in Android Auto.</string>
+    <string name="car_google_action">Dodaj račun</string>
+    <string name="car_profile_title">Kako naj vas kličemo?</string>
+    <string name="car_profile_name_hint">Vaše ime</string>
+    <string name="car_units_title">Enote</string>
+    <string name="car_units_distance">Razdalja</string>
+    <string name="car_units_kilometers">Kilometri</string>
+    <string name="car_units_miles">Milje</string>
+    <string name="car_units_temperature">Temperatura</string>
+    <string name="car_units_celsius">Celzija (°C)</string>
+    <string name="car_units_fahrenheit">Fahrenheita (°F)</string>
 </resources>

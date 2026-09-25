@@ -52,4 +52,32 @@
     <string name="theme_summary">Tmavý motiv používá černé pozadí, které pomáhá na některých modelech šetřit baterii</string>
     <string name="dark">Tmavý</string>
     <string name="light">Světlý</string>
+
+    <!-- Automotive -->
+    <string name="car_network_title">Připojit k Wi-Fi</string>
+    <string name="car_network_connected">Připojeno k %1$s.</string>
+    <string name="car_network_not_connected">Nepřipojeno. Přes Wi-Fi získáte aktualizace softwaru, správný čas a online služby.</string>
+    <string name="car_network_action">Nastavení Wi-Fi</string>
+    <string name="car_bluetooth_title">Spárovat telefon</string>
+    <string name="car_bluetooth_paired">Spárováno: %1$s</string>
+    <string name="car_bluetooth_none">Zatím není spárován žádný telefon. Spárujte telefon pro hovory, média a Android Auto.</string>
+    <string name="car_bluetooth_action">Nastavení Bluetooth</string>
+    <string name="car_lockscreen_title">Chraňte svůj profil</string>
+    <string name="car_lockscreen_set">Zámek obrazovky je nastaven.</string>
+    <string name="car_lockscreen_none">Volitelně vyžadovat PIN, gesto nebo heslo k odemknutí profilu.</string>
+    <string name="car_lockscreen_action_set">Nastavit zámek obrazovky</string>
+    <string name="car_lockscreen_action_change">Změnit zámek obrazovky</string>
+    <string name="car_google_title">Přidat účet Google</string>
+    <string name="car_google_added">Přihlášeno jako %1$s.</string>
+    <string name="car_google_none">Vyžadováno pro Obchod Play a Android Auto.</string>
+    <string name="car_google_action">Přidat účet</string>
+    <string name="car_profile_title">Jak vám máme říkat?</string>
+    <string name="car_profile_name_hint">Vaše jméno</string>
+    <string name="car_units_title">Jednotky</string>
+    <string name="car_units_distance">Vzdálenost</string>
+    <string name="car_units_kilometers">Kilometry</string>
+    <string name="car_units_miles">Míle</string>
+    <string name="car_units_temperature">Teplota</string>
+    <string name="car_units_celsius">Celsius (°C)</string>
+    <string name="car_units_fahrenheit">Fahrenheit (°F)</string>
 </resources>

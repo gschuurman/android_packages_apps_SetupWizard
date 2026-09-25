@@ -36,4 +36,32 @@
     <string name="setup_theme">Tema</string>
     <string name="dark">Mörkt</string>
     <string name="light">Ljust</string>
+
+    <!-- Automotive -->
+    <string name="car_network_title">Anslut till wifi</string>
+    <string name="car_network_connected">Ansluten till %1$s.</string>
+    <string name="car_network_not_connected">Inte ansluten. Via wifi får du programuppdateringar, rätt tid och onlinetjänster.</string>
+    <string name="car_network_action">Wifi-inställningar</string>
+    <string name="car_bluetooth_title">Parkoppla din telefon</string>
+    <string name="car_bluetooth_paired">Parkopplad: %1$s</string>
+    <string name="car_bluetooth_none">Ingen telefon har parkopplats än. Parkoppla en för samtal, media och Android Auto.</string>
+    <string name="car_bluetooth_action">Bluetooth-inställningar</string>
+    <string name="car_lockscreen_title">Skydda din profil</string>
+    <string name="car_lockscreen_set">Ett skärmlås har angetts.</string>
+    <string name="car_lockscreen_none">Kräv eventuellt en pinkod, ett mönster eller ett lösenord för att låsa upp din profil.</string>
+    <string name="car_lockscreen_action_set">Ställ in skärmlås</string>
+    <string name="car_lockscreen_action_change">Ändra skärmlås</string>
+    <string name="car_google_title">Lägg till ditt Google-konto</string>
+    <string name="car_google_added">Inloggad som %1$s.</string>
+    <string name="car_google_none">Krävs för Play Butik och Android Auto.</string>
+    <string name="car_google_action">Lägg till konto</string>
+    <string name="car_profile_title">Vad ska vi kalla dig?</string>
+    <string name="car_profile_name_hint">Ditt namn</string>
+    <string name="car_units_title">Enheter</string>
+    <string name="car_units_distance">Avstånd</string>
+    <string name="car_units_kilometers">Kilometer</string>
+    <string name="car_units_miles">Engelska mil</string>
+    <string name="car_units_temperature">Temperatur</string>
+    <string name="car_units_celsius">Celsius (°C)</string>
+    <string name="car_units_fahrenheit">Fahrenheit (°F)</string>
 </resources>

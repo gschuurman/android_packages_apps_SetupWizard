@@ -37,4 +37,32 @@
     <string name="services_help_improve_cm">Axuda a mellorar <xliff:g id="name" example="LineageOS">%s</xliff:g></string>
     <string name="services_metrics_label"><xliff:g id="name" example="Axuda a mellorar LineageOS">%1$s</xliff:g> enviando automaticamente diagnóstico e uso de datos a <xliff:g id="name" example="LineageOS">%2$s</xliff:g>. Esta información non se pode utilizar para identificalo a vostede e acaba nas mans dos equipos que traballan en cousas como a duración da batería, rendemento das aplicacións e novas características de <xliff:g id="name" example="LineageOS">%3$s</xliff:g>.</string>
     <string name="services_os_nav_keys_label"><b>Usar as teclas de navegación</b> en vez das do hardware.</string>
+
+    <!-- Automotive -->
+    <string name="car_network_title">Conectarse a unha rede wifi</string>
+    <string name="car_network_connected">Conectado a %1$s.</string>
+    <string name="car_network_not_connected">Sen conexión. A wifi proporciona actualizacións de software, a hora correcta e servizos en liña.</string>
+    <string name="car_network_action">Configuración da wifi</string>
+    <string name="car_bluetooth_title">Vincular o teléfono</string>
+    <string name="car_bluetooth_paired">Vinculado: %1$s</string>
+    <string name="car_bluetooth_none">Aínda non hai ningún teléfono vinculado. Vincula un para chamadas, contido multimedia e Android Auto.</string>
+    <string name="car_bluetooth_action">Configuración do Bluetooth</string>
+    <string name="car_lockscreen_title">Protexer o teu perfil</string>
+    <string name="car_lockscreen_set">Hai un bloqueo de pantalla configurado.</string>
+    <string name="car_lockscreen_none">Opcionalmente, solicita un PIN, un padrón ou un contrasinal para desbloquear o perfil.</string>
+    <string name="car_lockscreen_action_set">Configurar bloqueo de pantalla</string>
+    <string name="car_lockscreen_action_change">Cambiar bloqueo de pantalla</string>
+    <string name="car_google_title">Engadir a túa conta de Google</string>
+    <string name="car_google_added">Sesión iniciada como %1$s.</string>
+    <string name="car_google_none">Necesaria para Play Store e Android Auto.</string>
+    <string name="car_google_action">Engadir conta</string>
+    <string name="car_profile_title">Como queres que te chamemos?</string>
+    <string name="car_profile_name_hint">O teu nome</string>
+    <string name="car_units_title">Unidades</string>
+    <string name="car_units_distance">Distancia</string>
+    <string name="car_units_kilometers">Quilómetros</string>
+    <string name="car_units_miles">Millas</string>
+    <string name="car_units_temperature">Temperatura</string>
+    <string name="car_units_celsius">Celsius (°C)</string>
+    <string name="car_units_fahrenheit">Fahrenheit (°F)</string>
 </resources>

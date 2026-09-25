@@ -52,4 +52,32 @@
     <string name="theme_summary">მუქი იერსახე იყენებს შავ ფონს და მეტად ზოგავს ენერგიას ზოგიერთ ეკრანზე</string>
     <string name="dark">მუქი</string>
     <string name="light">ნათელი</string>
+
+    <!-- Automotive -->
+    <string name="car_network_title">Wi-Fi-თან დაკავშირება</string>
+    <string name="car_network_connected">დაკავშირებულია %1$s-თან.</string>
+    <string name="car_network_not_connected">არ არის დაკავშირებული. Wi-Fi-ით მიიღებთ პროგრამულ განახლებებს, ზუსტ დროს და ონლაინ სერვისებს.</string>
+    <string name="car_network_action">Wi-Fi-ის პარამეტრები</string>
+    <string name="car_bluetooth_title">დააწყვილეთ ტელეფონი</string>
+    <string name="car_bluetooth_paired">დაწყვილებულია: %1$s</string>
+    <string name="car_bluetooth_none">ტელეფონი ჯერ არ არის დაწყვილებული. დააწყვილეთ ზარების, მედიისა და Android Auto-სთვის.</string>
+    <string name="car_bluetooth_action">Bluetooth-ის პარამეტრები</string>
+    <string name="car_lockscreen_title">დაიცავით პროფილი</string>
+    <string name="car_lockscreen_set">ეკრანის დაბლოკვა დაყენებულია.</string>
+    <string name="car_lockscreen_none">სურვილისამებრ, მოითხოვეთ PIN-კოდი, ნიმუში ან პაროლი პროფილის განსაბლოკად.</string>
+    <string name="car_lockscreen_action_set">ეკრანის დაბლოკვის დაყენება</string>
+    <string name="car_lockscreen_action_change">ეკრანის დაბლოკვის შეცვლა</string>
+    <string name="car_google_title">დაამატეთ Google ანგარიში</string>
+    <string name="car_google_added">შესული ხართ როგორც %1$s.</string>
+    <string name="car_google_none">საჭიროა Play Store-ისა და Android Auto-სთვის.</string>
+    <string name="car_google_action">ანგარიშის დამატება</string>
+    <string name="car_profile_title">როგორ მოგმართოთ?</string>
+    <string name="car_profile_name_hint">თქვენი სახელი</string>
+    <string name="car_units_title">ერთეულები</string>
+    <string name="car_units_distance">მანძილი</string>
+    <string name="car_units_kilometers">კილომეტრები</string>
+    <string name="car_units_miles">მილები</string>
+    <string name="car_units_temperature">ტემპერატურა</string>
+    <string name="car_units_celsius">ცელსიუსი (°C)</string>
+    <string name="car_units_fahrenheit">ფარენჰაიტი (°F)</string>
 </resources>

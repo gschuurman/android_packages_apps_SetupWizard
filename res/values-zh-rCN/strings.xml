@@ -52,4 +52,32 @@
     <string name="theme_summary">深色模式使用黑色背景来帮助电池在一些场景下提升续航能力</string>
     <string name="dark">深色</string>
     <string name="light">浅色</string>
+
+    <!-- Automotive -->
+    <string name="car_network_title">连接到 WLAN</string>
+    <string name="car_network_connected">已连接到 %1$s。</string>
+    <string name="car_network_not_connected">未连接。通过 WLAN 可获取软件更新、准确的时间和在线服务。</string>
+    <string name="car_network_action">WLAN 设置</string>
+    <string name="car_bluetooth_title">配对您的手机</string>
+    <string name="car_bluetooth_paired">已配对：%1$s</string>
+    <string name="car_bluetooth_none">尚未配对手机。请配对一部手机以使用通话、媒体和 Android Auto。</string>
+    <string name="car_bluetooth_action">蓝牙设置</string>
+    <string name="car_lockscreen_title">保护您的个人资料</string>
+    <string name="car_lockscreen_set">已设置屏幕锁定。</string>
+    <string name="car_lockscreen_none">您可以选择要求输入 PIN 码、图案或密码来解锁个人资料。</string>
+    <string name="car_lockscreen_action_set">设置屏幕锁定</string>
+    <string name="car_lockscreen_action_change">更改屏幕锁定</string>
+    <string name="car_google_title">添加您的 Google 帐号</string>
+    <string name="car_google_added">已以 %1$s 的身份登录。</string>
+    <string name="car_google_none">Play 商店和 Android Auto 需要此帐号。</string>
+    <string name="car_google_action">添加帐号</string>
+    <string name="car_profile_title">我们该怎么称呼您？</string>
+    <string name="car_profile_name_hint">您的名字</string>
+    <string name="car_units_title">单位</string>
+    <string name="car_units_distance">距离</string>
+    <string name="car_units_kilometers">公里</string>
+    <string name="car_units_miles">英里</string>
+    <string name="car_units_temperature">温度</string>
+    <string name="car_units_celsius">摄氏度 (°C)</string>
+    <string name="car_units_fahrenheit">华氏度 (°F)</string>
 </resources>
