@@ -29,7 +29,7 @@ public class NetworkSetupActivity extends SubBaseActivity {
             finishAction(RESULT_SKIP);
             return;
         }
-        if (SetupWizardUtils.isOwner()) {
+        if (SetupWizardUtils.isOwner(this)) {
             tryEnablingWifi();
         }
         Intent intent = new Intent(ACTION_SETUP_NETWORK);

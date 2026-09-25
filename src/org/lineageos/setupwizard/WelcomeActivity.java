@@ -11,6 +11,7 @@ import static org.lineageos.setupwizard.SetupWizardApp.ACTION_EMERGENCY_DIAL;
 import android.content.Intent;
 import android.os.Bundle;
 import android.os.Build;
+import android.provider.Settings;
 import android.view.View;
 import android.widget.Button;
 import android.widget.TextView;
@@ -40,8 +41,15 @@ public class WelcomeActivity extends SubBaseActivity {
         Button skipButton = findViewById(R.id.skip);
         startButton.setOnClickListener(view -> onNextPressed());
         findViewById(R.id.launch_accessibility)
-                .setOnClickListener(
-                        view -> startSubactivity(new Intent(ACTION_ACCESSIBILITY_SETTINGS)));
+                .setOnClickListener(view -> {
+                    if (SetupWizardUtils.isAutomotive(this)) {
+                        // Car Settings has no setup-flow accessibility screen; it returns
+                        // RESULT_CANCELED on back, so don't treat it as a subactivity.
+                        startActivity(new Intent(Settings.ACTION_ACCESSIBILITY_SETTINGS));
+                    } else {
+                        startSubactivity(new Intent(ACTION_ACCESSIBILITY_SETTINGS));
+                    }
+                });
 
         FooterButtonStyleUtils.applyPrimaryButtonPartnerResource(this, startButton, true);
 

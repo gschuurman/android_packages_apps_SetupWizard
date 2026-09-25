@@ -216,7 +216,7 @@ public abstract class BaseSetupWizardActivity extends AppCompatActivity implemen
     }
 
     protected final void onSetupStart() {
-        if (SetupWizardUtils.isOwner()) {
+        if (SetupWizardUtils.isOwner(this)) {
             tryEnablingWifi();
         }
     }

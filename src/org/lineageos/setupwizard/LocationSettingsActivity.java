@@ -14,6 +14,8 @@ import android.provider.Settings;
 import android.view.View;
 import android.widget.CheckBox;
 
+import org.lineageos.setupwizard.util.SetupWizardUtils;
+
 public class LocationSettingsActivity extends BaseSetupWizardActivity {
 
     private CheckBox mLocationAccess;
@@ -36,7 +38,9 @@ public class LocationSettingsActivity extends BaseSetupWizardActivity {
         locationAccessView.setOnClickListener(
                 v -> mLocationAccess.setChecked(!mLocationAccess.isChecked()));
         View locationAgpsAccessView = findViewById(R.id.location_agps);
-        if (mUserManager.isMainUser()) {
+        // Headless system user devices (Automotive) have no main user: the owner decides.
+        if (mUserManager.isMainUser() || (UserManager.isHeadlessSystemUserMode()
+                && SetupWizardUtils.isOwner(this))) {
             locationAgpsAccessView.setOnClickListener(
                     v -> mLocationAgpsAccess.setChecked(!mLocationAgpsAccess.isChecked()));
         } else {

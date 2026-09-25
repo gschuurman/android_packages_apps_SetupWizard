@@ -29,5 +29,9 @@ android_app {
         "org.lineageos.platform.internal",
     ],
 
-    libs: ["telephony-common"],
+    libs: [
+        "telephony-common",
+        // Automotive units page only; optional <uses-library> in the manifest.
+        "android.car",
+    ],
 }

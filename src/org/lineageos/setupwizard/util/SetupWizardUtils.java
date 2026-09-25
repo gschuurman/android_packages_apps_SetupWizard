@@ -31,6 +31,7 @@ import android.content.Intent;
 import android.content.SharedPreferences;
 import android.content.om.IOverlayManager;
 import android.content.pm.PackageManager;
+import android.content.pm.UserInfo;
 import android.content.res.Resources;
 import android.hardware.biometrics.BiometricManager;
 import android.net.ConnectivityManager;
@@ -68,6 +69,9 @@ public class SetupWizardUtils {
     private static final String CONFIG_HIDE_RECOVERY_UPDATE = "config_hideRecoveryUpdate";
     private static final String PROP_BUILD_DATE = "ro.build.date.utc";
 
+    // CarSettings.Secure.KEY_SETUP_WIZARD_IN_PROGRESS: car SystemUI hides the system bars while set.
+    private static final String CAR_SETUP_WIZARD_IN_PROGRESS = "android.car.SETUP_WIZARD_IN_PROGRESS";
+
     private SetupWizardUtils() {
     }
 
@@ -103,8 +107,44 @@ public class SetupWizardUtils {
         return !featureHidden;
     }
 
-    public static boolean isOwner() {
-        return UserHandle.myUserId() == 0;
+    /**
+     * Whether this user gets the full, device-wide setup flow. That is the system user, except on
+     * headless system user devices (Android Automotive), where the system user never runs in the
+     * foreground and the first full user (the first driver) sets up the device instead.
+     */
+    public static boolean isOwner(Context context) {
+        if (!UserManager.isHeadlessSystemUserMode()) {
+            return UserHandle.myUserId() == UserHandle.USER_SYSTEM;
+        }
+        int firstFullUser = UserHandle.USER_NULL;
+        for (UserInfo user : context.getSystemService(UserManager.class).getUsers()) {
+            if (user.isFull() && user.id != UserHandle.USER_SYSTEM
+                    && (firstFullUser == UserHandle.USER_NULL || user.id < firstFullUser)) {
+                firstFullUser = user.id;
+            }
+        }
+        return UserHandle.myUserId() == firstFullUser;
+    }
+
+    /** Headless system user devices set up the system user together with the first full user. */
+    public static boolean isHeadlessSystemUser() {
+        return UserManager.isHeadlessSystemUserMode()
+                && UserHandle.myUserId() == UserHandle.USER_SYSTEM;
+    }
+
+    public static boolean isAutomotive(Context context) {
+        return context.getPackageManager().hasSystemFeature(PackageManager.FEATURE_AUTOMOTIVE);
+    }
+
+    public static void setCarSetupInProgress(Context context, boolean inProgress) {
+        if (isAutomotive(context)) {
+            Settings.Secure.putInt(context.getContentResolver(), CAR_SETUP_WIZARD_IN_PROGRESS,
+                    inProgress ? 1 : 0);
+        }
+    }
+
+    public static boolean hasGmsCore(Context context) {
+        return isPackageInstalled(context, GMS_PACKAGE);
     }
 
     public static boolean isManagedProfile(Context context) {
@@ -182,6 +222,13 @@ public class SetupWizardUtils {
         }
         Settings.Secure.putInt(contentResolver,
                 Settings.Secure.USER_SETUP_COMPLETE, 1);
+        if (UserManager.isHeadlessSystemUserMode()
+                && UserHandle.myUserId() != UserHandle.USER_SYSTEM) {
+            // The headless system user never runs the wizard: complete it together with this user.
+            Settings.Secure.putIntForUser(contentResolver,
+                    Settings.Secure.USER_SETUP_COMPLETE, 1, UserHandle.USER_SYSTEM);
+        }
+        setCarSetupInProgress(context, false);
         if (hasLeanback(context)) {
             Settings.Secure.putInt(contentResolver,
                     Settings.Secure.TV_USER_SETUP_COMPLETE, 1);

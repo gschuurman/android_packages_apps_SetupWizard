@@ -68,7 +68,7 @@ public class SetupWizardApp extends Application {
         mHandler.postDelayed(mRadioTimeoutRunnable, SetupWizardApp.RADIO_READY_TIMEOUT);
         if (SetupWizardUtils.hasGMS(this)) {
             SetupWizardUtils.disableHome(this);
-            if (SetupWizardUtils.isOwner()) {
+            if (SetupWizardUtils.isOwner(this)) {
                 Settings.Global.putInt(getContentResolver(),
                         Settings.Global.ASSISTED_GPS_ENABLED, 1);
             }

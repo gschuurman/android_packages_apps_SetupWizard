@@ -16,6 +16,7 @@ import static org.lineageos.setupwizard.SetupWizardApp.LOGV;
 import android.annotation.Nullable;
 import android.content.Intent;
 import android.os.Bundle;
+import android.os.UserManager;
 import android.util.Log;
 
 import androidx.appcompat.app.AppCompatActivity;
@@ -36,10 +37,23 @@ public class SetupWizardActivity extends AppCompatActivity {
             finish();
             return;
         }
+        if (SetupWizardUtils.isHeadlessSystemUser()) {
+            // Never in the foreground; set up together with the first full user (see isOwner).
+            SetupWizardUtils.disableHome(this);
+            finish();
+            return;
+        }
+        if (!getSystemService(UserManager.class).isUserUnlocked()) {
+            // Direct boot: wait for the unlock on a visible page (see WaitForUnlockActivity).
+            startActivity(new Intent(this, WaitForUnlockActivity.class));
+            finish();
+            return;
+        }
+        SetupWizardUtils.setCarSetupInProgress(this, true);
         SetupWizardUtils.enableComponent(this, WizardManager.class);
         Intent intent = new Intent(ACTION_LOAD);
         Bundle wizardBundle = new Bundle();
-        if (SetupWizardUtils.isOwner()) {
+        if (SetupWizardUtils.isOwner(this)) {
             wizardBundle.putString(EXTRA_SCRIPT_URI, getString(R.string.lineage_wizard_script_uri));
         } else if (SetupWizardUtils.isManagedProfile(this)) {
             wizardBundle.putString(EXTRA_SCRIPT_URI,

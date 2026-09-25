@@ -33,6 +33,11 @@
     <uses-permission android:name="lineageos.permission.FINISH_SETUP" />
     <uses-permission android:name="lineageos.permission.WRITE_SETTINGS" />
     <uses-permission android:name="lineageos.permission.WRITE_SECURE_SETTINGS" />
+    <!-- Automotive: complete setup for the headless system user too (see finishSetupWizard) -->
+    <uses-permission android:name="android.permission.INTERACT_ACROSS_USERS_FULL" />
+    <!-- Automotive: units page (CarUnitsActivity) -->
+    <uses-permission android:name="android.car.permission.READ_CAR_DISPLAY_UNITS" />
+    <uses-permission android:name="android.car.permission.CONTROL_CAR_DISPLAY_UNITS" />
 
     <permission
         android:name="lineageos.permission.FINISH_SETUP"
@@ -54,6 +59,9 @@
         android:taskAffinity="com.android.wizard"
         android:name=".SetupWizardApp">
 
+        <!-- Automotive only: the units page talks to the vehicle HAL through Car. -->
+        <uses-library android:name="android.car" android:required="false" />
+
         <activity
             android:theme="@style/NoDisplay"
             android:label="@string/activity_label_empty"
@@ -67,10 +75,14 @@
                 <action android:name="com.android.wizard.NEXT" />
                 <category android:name="android.intent.category.DEFAULT" />
             </intent-filter>
+            <meta-data android:name="distractionOptimized" android:value="true" />
         </activity>
 
+        <!-- Direct boot aware: on Android Automotive the driver is still locked when it becomes
+             the foreground user, and a home activity has to run for that switch to complete. -->
         <activity
             android:name=".SetupWizardActivity"
+            android:directBootAware="true"
             android:label="@string/activity_label_empty"
             android:lockTaskMode="normal"
             android:launchMode="singleTask"
@@ -86,6 +98,7 @@
                 <category android:name="android.intent.category.HOME" />
                 <category android:name="android.intent.category.DEFAULT" />
             </intent-filter>
+            <meta-data android:name="distractionOptimized" android:value="true" />
         </activity>
 
         <activity
@@ -99,6 +112,7 @@
                 <action android:name="org.lineageos.setupwizard.LINEAGE_BLUETOOTH_SETUP" />
                 <category android:name="android.intent.category.DEFAULT" />
             </intent-filter>
+            <meta-data android:name="distractionOptimized" android:value="true" />
         </activity>
 
         <activity
@@ -112,6 +126,7 @@
                 <action android:name="org.lineageos.setupwizard.LINEAGE_WELCOME" />
                 <category android:name="android.intent.category.DEFAULT" />
             </intent-filter>
+            <meta-data android:name="distractionOptimized" android:value="true" />
         </activity>
 
         <activity
@@ -125,6 +140,7 @@
                 <action android:name="org.lineageos.setupwizard.LINEAGE_LOCALE" />
                 <category android:name="android.intent.category.DEFAULT" />
             </intent-filter>
+            <meta-data android:name="distractionOptimized" android:value="true" />
         </activity>
 
         <activity
@@ -138,6 +154,7 @@
                 <action android:name="org.lineageos.setupwizard.LINEAGE_DATETIME" />
                 <category android:name="android.intent.category.DEFAULT" />
             </intent-filter>
+            <meta-data android:name="distractionOptimized" android:value="true" />
         </activity>
 
         <activity
@@ -151,6 +168,7 @@
                 <action android:name="org.lineageos.setupwizard.LINEAGE_SIM_MISSING" />
                 <category android:name="android.intent.category.DEFAULT" />
             </intent-filter>
+            <meta-data android:name="distractionOptimized" android:value="true" />
         </activity>
 
         <activity
@@ -164,6 +182,7 @@
                 <action android:name="org.lineageos.setupwizard.LINEAGE_NETWORK_SETUP" />
                 <category android:name="android.intent.category.DEFAULT" />
             </intent-filter>
+            <meta-data android:name="distractionOptimized" android:value="true" />
         </activity>
 
         <activity
@@ -177,6 +196,7 @@
                 <action android:name="org.lineageos.setupwizard.LINEAGE_LOCATION_SETTINGS" />
                 <category android:name="android.intent.category.DEFAULT" />
             </intent-filter>
+            <meta-data android:name="distractionOptimized" android:value="true" />
         </activity>
 
         <activity
@@ -190,6 +210,7 @@
                 <action android:name="org.lineageos.setupwizard.LINEAGE_RECOVERY_UPDATE" />
                 <category android:name="android.intent.category.DEFAULT" />
             </intent-filter>
+            <meta-data android:name="distractionOptimized" android:value="true" />
         </activity>
 
         <activity
@@ -202,6 +223,7 @@
                 <action android:name="org.lineageos.setupwizard.DEVICE_SPECIFIC" />
                 <category android:name="android.intent.category.DEFAULT" />
             </intent-filter>
+            <meta-data android:name="distractionOptimized" android:value="true" />
         </activity>
 
         <activity
@@ -215,6 +237,7 @@
                 <action android:name="org.lineageos.setupwizard.LINEAGE_SETTINGS" />
                 <category android:name="android.intent.category.DEFAULT" />
             </intent-filter>
+            <meta-data android:name="distractionOptimized" android:value="true" />
         </activity>
 
         <activity
@@ -228,6 +251,7 @@
                 <action android:name="org.lineageos.setupwizard.NAVIGATION_SETTINGS" />
                 <category android:name="android.intent.category.DEFAULT" />
             </intent-filter>
+            <meta-data android:name="distractionOptimized" android:value="true" />
         </activity>
 
         <activity
@@ -241,6 +265,7 @@
                 <action android:name="org.lineageos.setupwizard.LINEAGE_BIOMETRIC_SETTINGS" />
                 <category android:name="android.intent.category.DEFAULT" />
             </intent-filter>
+            <meta-data android:name="distractionOptimized" android:value="true" />
         </activity>
 
         <activity
@@ -254,6 +279,7 @@
                 <action android:name="org.lineageos.setupwizard.LINEAGE_LOCKSCREEN_SETTINGS" />
                 <category android:name="android.intent.category.DEFAULT" />
             </intent-filter>
+            <meta-data android:name="distractionOptimized" android:value="true" />
         </activity>
 
         <activity
@@ -267,6 +293,7 @@
                 <action android:name="org.lineageos.setupwizard.LINEAGE_RESTORE_BACKUP" />
                 <category android:name="android.intent.category.DEFAULT" />
             </intent-filter>
+            <meta-data android:name="distractionOptimized" android:value="true" />
         </activity>
 
         <activity
@@ -280,6 +307,7 @@
                 <action android:name="org.lineageos.setupwizard.THEME_SETTINGS" />
                 <category android:name="android.intent.category.DEFAULT" />
             </intent-filter>
+            <meta-data android:name="distractionOptimized" android:value="true" />
         </activity>
 
         <activity
@@ -294,6 +322,102 @@
                 <action android:name="org.lineageos.setupwizard.SETUP_FINISHED" />
                 <category android:name="android.intent.category.DEFAULT" />
             </intent-filter>
+            <meta-data android:name="distractionOptimized" android:value="true" />
+        </activity>
+
+        <activity
+            android:name=".WaitForUnlockActivity"
+            android:directBootAware="true"
+            android:label="@string/activity_label_empty"
+            android:immersive="true"
+            android:exported="false">
+            <meta-data android:name="distractionOptimized" android:value="true" />
+        </activity>
+
+        <!-- Automotive pages (res/raw-car) -->
+
+        <activity
+            android:name=".car.CarNetworkActivity"
+            android:label="@string/activity_label_empty"
+            android:configChanges="mcc|mnc"
+            android:immersive="true"
+            android:exported="false"
+            android:windowSoftInputMode="stateAlwaysHidden">
+            <intent-filter>
+                <action android:name="org.lineageos.setupwizard.CAR_NETWORK_SETUP" />
+                <category android:name="android.intent.category.DEFAULT" />
+            </intent-filter>
+            <meta-data android:name="distractionOptimized" android:value="true" />
+        </activity>
+
+        <activity
+            android:name=".car.CarBluetoothActivity"
+            android:label="@string/activity_label_empty"
+            android:configChanges="mcc|mnc"
+            android:immersive="true"
+            android:exported="false"
+            android:windowSoftInputMode="stateAlwaysHidden">
+            <intent-filter>
+                <action android:name="org.lineageos.setupwizard.CAR_BLUETOOTH_SETUP" />
+                <category android:name="android.intent.category.DEFAULT" />
+            </intent-filter>
+            <meta-data android:name="distractionOptimized" android:value="true" />
+        </activity>
+
+        <activity
+            android:name=".car.CarProfileActivity"
+            android:label="@string/activity_label_empty"
+            android:configChanges="mcc|mnc"
+            android:immersive="true"
+            android:exported="false"
+            android:windowSoftInputMode="stateAlwaysHidden">
+            <intent-filter>
+                <action android:name="org.lineageos.setupwizard.CAR_PROFILE" />
+                <category android:name="android.intent.category.DEFAULT" />
+            </intent-filter>
+            <meta-data android:name="distractionOptimized" android:value="true" />
+        </activity>
+
+        <activity
+            android:name=".car.CarUnitsActivity"
+            android:label="@string/activity_label_empty"
+            android:configChanges="mcc|mnc"
+            android:immersive="true"
+            android:exported="false"
+            android:windowSoftInputMode="stateAlwaysHidden">
+            <intent-filter>
+                <action android:name="org.lineageos.setupwizard.CAR_UNITS" />
+                <category android:name="android.intent.category.DEFAULT" />
+            </intent-filter>
+            <meta-data android:name="distractionOptimized" android:value="true" />
+        </activity>
+
+        <activity
+            android:name=".car.CarScreenLockActivity"
+            android:label="@string/activity_label_empty"
+            android:configChanges="mcc|mnc"
+            android:immersive="true"
+            android:exported="false"
+            android:windowSoftInputMode="stateAlwaysHidden">
+            <intent-filter>
+                <action android:name="org.lineageos.setupwizard.CAR_LOCKSCREEN_SETTINGS" />
+                <category android:name="android.intent.category.DEFAULT" />
+            </intent-filter>
+            <meta-data android:name="distractionOptimized" android:value="true" />
+        </activity>
+
+        <activity
+            android:name=".car.GoogleAccountActivity"
+            android:label="@string/activity_label_empty"
+            android:configChanges="mcc|mnc"
+            android:immersive="true"
+            android:exported="false"
+            android:windowSoftInputMode="stateAlwaysHidden">
+            <intent-filter>
+                <action android:name="org.lineageos.setupwizard.GOOGLE_ACCOUNT" />
+                <category android:name="android.intent.category.DEFAULT" />
+            </intent-filter>
+            <meta-data android:name="distractionOptimized" android:value="true" />
         </activity>
 
         <receiver
