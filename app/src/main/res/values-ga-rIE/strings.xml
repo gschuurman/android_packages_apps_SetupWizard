@@ -80,4 +80,31 @@
     <string name="swipe_up_to_go_home">Svaidhpeáil suas chun dul abhaile</string>
     <string name="tap_home_to_go_home">Tapáil an deilbhín nascleanúna lár chun dul abhaile</string>
     <string name="press_center_to_go_home">Brúigh an cnaipe lárnach chun dul abhaile</string>
+
+    <string name="car_network_title">Ceangail le Wi-Fi</string>
+    <string name="car_network_connected">Ceangailte le %1$s.</string>
+    <string name="car_network_not_connected">Gan cheangal. Faigheann tú nuashonruithe bogearraí, an t-am ceart agus seirbhísí ar líne trí Wi-Fi.</string>
+    <string name="car_network_action">Socruithe Wi-Fi</string>
+    <string name="car_bluetooth_title">Péireáil do ghuthán</string>
+    <string name="car_bluetooth_paired">Péireáilte: %1$s</string>
+    <string name="car_bluetooth_none">Níl aon ghuthán péireáilte fós. Péireáil ceann le haghaidh glaonna, meán agus Android Auto.</string>
+    <string name="car_bluetooth_action">Socruithe Bluetooth</string>
+    <string name="car_lockscreen_title">Cosain do phróifíl</string>
+    <string name="car_lockscreen_set">Tá glas scáileáin socraithe.</string>
+    <string name="car_lockscreen_none">Más mian leat, éiligh UAP, patrún nó pasfhocal chun do phróifíl a dhíghlasáil.</string>
+    <string name="car_lockscreen_action_set">Socraigh glas scáileáin</string>
+    <string name="car_lockscreen_action_change">Athraigh an glas scáileáin</string>
+    <string name="car_google_title">Cuir do chuntas Google leis</string>
+    <string name="car_google_added">Sínithe isteach mar %1$s.</string>
+    <string name="car_google_none">Ag teastáil do Play Store agus Android Auto.</string>
+    <string name="car_google_action">Cuir cuntas leis</string>
+    <string name="car_profile_title">Cad ba cheart dúinn tú a thabhairt ort?</string>
+    <string name="car_profile_name_hint">D\'ainm</string>
+    <string name="car_units_title">Aonaid</string>
+    <string name="car_units_distance">Fad</string>
+    <string name="car_units_kilometers">Ciliméadair</string>
+    <string name="car_units_miles">Mílte</string>
+    <string name="car_units_temperature">Teocht</string>
+    <string name="car_units_celsius">Celsius (°C)</string>
+    <string name="car_units_fahrenheit">Fahrenheit (°F)</string>
 </resources>

@@ -22,4 +22,31 @@
     <string name="setup_location">Standuertservicer</string>
     <string name="location_access_summary"><b>Appen déi deng Berechtegung gefrot hunn</b> den Zougrëff op d\'Standuertinformatiounen erlaben. Dat ka fir den aktuelle Standuert an och fir fréier Standuerter gëllen.</string>
     <string name="services_os_nav_keys_label"><b>Schierm-Navigatiounstasten</b> amplaz Hardwaretaste benotzen.</string>
+
+    <string name="car_network_title">Mat WLAN verbannen</string>
+    <string name="car_network_connected">Verbonne mat %1$s.</string>
+    <string name="car_network_not_connected">Net verbonnen. Iwwer WLAN kriss du Software-Updates, déi richteg Zäit an Onlineservicer.</string>
+    <string name="car_network_action">WLAN-Astellungen</string>
+    <string name="car_bluetooth_title">Däin Telefon koppelen</string>
+    <string name="car_bluetooth_paired">Gekoppelt: %1$s</string>
+    <string name="car_bluetooth_none">Nach keen Telefon gekoppelt. Koppel een fir Uriff, Medien an Android Auto.</string>
+    <string name="car_bluetooth_action">Bluetooth-Astellungen</string>
+    <string name="car_lockscreen_title">Däi Profil schützen</string>
+    <string name="car_lockscreen_set">Eng Schiermspär ass agestallt.</string>
+    <string name="car_lockscreen_none">Optional e PIN, e Muster oder e Passwuert fir däi Profil opzespären.</string>
+    <string name="car_lockscreen_action_set">Schiermspär astellen</string>
+    <string name="car_lockscreen_action_change">Schiermspär änneren</string>
+    <string name="car_google_title">Däi Google-Kont derbäisetzen</string>
+    <string name="car_google_added">Ageloggt als %1$s.</string>
+    <string name="car_google_none">Néideg fir de Play Store an Android Auto.</string>
+    <string name="car_google_action">Kont derbäisetzen</string>
+    <string name="car_profile_title">Wéi solle mir dech nennen?</string>
+    <string name="car_profile_name_hint">Däin Numm</string>
+    <string name="car_units_title">Eenheeten</string>
+    <string name="car_units_distance">Distanz</string>
+    <string name="car_units_kilometers">Kilometer</string>
+    <string name="car_units_miles">Meilen</string>
+    <string name="car_units_temperature">Temperatur</string>
+    <string name="car_units_celsius">Celsius (°C)</string>
+    <string name="car_units_fahrenheit">Fahrenheit (°F)</string>
 </resources>

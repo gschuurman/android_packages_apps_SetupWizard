@@ -51,4 +51,6 @@
     <string name="theme_summary">Dark theme uses a black background to help keep battery alive longer on some screens</string>
     <string name="dark">Dark</string>
     <string name="light">Light</string>
+
+    <string name="car_units_kilometers">Kilometres</string>
 </resources>

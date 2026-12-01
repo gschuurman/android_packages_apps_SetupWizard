@@ -80,4 +80,31 @@
     <string name="swipe_up_to_go_home">Llisqueu cap amunt per anar a l\'inici</string>
     <string name="tap_home_to_go_home">Toqueu la icona central de navegació per anar a l\'inici</string>
     <string name="press_center_to_go_home">Premeu el botó central per tornar a la pantalla d\'inici</string>
+
+    <string name="car_network_title">Connecta\'t a una xarxa Wi-Fi</string>
+    <string name="car_network_connected">Connectat a %1$s.</string>
+    <string name="car_network_not_connected">Sense connexió. La Wi-Fi et proporciona actualitzacions de programari, l\'hora correcta i serveis en línia.</string>
+    <string name="car_network_action">Configuració de la Wi-Fi</string>
+    <string name="car_bluetooth_title">Vincula el telèfon</string>
+    <string name="car_bluetooth_paired">Vinculat: %1$s</string>
+    <string name="car_bluetooth_none">Encara no hi ha cap telèfon vinculat. Vincula\'n un per a trucades, multimèdia i Android Auto.</string>
+    <string name="car_bluetooth_action">Configuració del Bluetooth</string>
+    <string name="car_lockscreen_title">Protegeix el teu perfil</string>
+    <string name="car_lockscreen_set">Hi ha un bloqueig de pantalla configurat.</string>
+    <string name="car_lockscreen_none">Opcionalment, demana un PIN, un patró o una contrasenya per desbloquejar el perfil.</string>
+    <string name="car_lockscreen_action_set">Configura el bloqueig de pantalla</string>
+    <string name="car_lockscreen_action_change">Canvia el bloqueig de pantalla</string>
+    <string name="car_google_title">Afegeix el teu compte de Google</string>
+    <string name="car_google_added">Has iniciat la sessió com a %1$s.</string>
+    <string name="car_google_none">Necessari per a Play Store i Android Auto.</string>
+    <string name="car_google_action">Afegeix un compte</string>
+    <string name="car_profile_title">Com et podem dir?</string>
+    <string name="car_profile_name_hint">El teu nom</string>
+    <string name="car_units_title">Unitats</string>
+    <string name="car_units_distance">Distància</string>
+    <string name="car_units_kilometers">Quilòmetres</string>
+    <string name="car_units_miles">Milles</string>
+    <string name="car_units_temperature">Temperatura</string>
+    <string name="car_units_celsius">Celsius (°C)</string>
+    <string name="car_units_fahrenheit">Fahrenheit (°F)</string>
 </resources>

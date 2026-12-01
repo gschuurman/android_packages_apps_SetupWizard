@@ -51,4 +51,31 @@
     <string name="theme_summary">Il teme scûr al dopre un fonts neri par aumentâ la durade de cjarie de batarie su cualchi schermi</string>
     <string name="dark">Scûr</string>
     <string name="light">Clâr</string>
+
+    <string name="car_network_title">Conetiti al Wi-Fi</string>
+    <string name="car_network_connected">Conetût a %1$s.</string>
+    <string name="car_network_not_connected">No conetût. Cul Wi-Fi tu ricevis i inzornaments software, la ore juste e i servizis in linie.</string>
+    <string name="car_network_action">Impostazions Wi-Fi</string>
+    <string name="car_bluetooth_title">Associe il to telefon</string>
+    <string name="car_bluetooth_paired">Associât: %1$s</string>
+    <string name="car_bluetooth_none">Ancjemò nissun telefon associât. Associent un pes clamadis, i contignûts multimediâi e Android Auto.</string>
+    <string name="car_bluetooth_action">Impostazions Bluetooth</string>
+    <string name="car_lockscreen_title">Protêç il to profîl</string>
+    <string name="car_lockscreen_set">Al è configurât un bloc dal schermi.</string>
+    <string name="car_lockscreen_none">In mût facoltatîf, domande un PIN, un model o une password par sblocâ il to profîl.</string>
+    <string name="car_lockscreen_action_set">Configure il bloc dal schermi</string>
+    <string name="car_lockscreen_action_change">Cambie il bloc dal schermi</string>
+    <string name="car_google_title">Zonte il to account di Google</string>
+    <string name="car_google_added">Jentrât come %1$s.</string>
+    <string name="car_google_none">Necessari pal Play Store e par Android Auto.</string>
+    <string name="car_google_action">Zonte account</string>
+    <string name="car_profile_title">Cemût ti clamìno?</string>
+    <string name="car_profile_name_hint">Il to non</string>
+    <string name="car_units_title">Unitâts</string>
+    <string name="car_units_distance">Distance</string>
+    <string name="car_units_kilometers">Chilometris</string>
+    <string name="car_units_miles">Miis</string>
+    <string name="car_units_temperature">Temperadure</string>
+    <string name="car_units_celsius">Celsius (°C)</string>
+    <string name="car_units_fahrenheit">Fahrenheit (°F)</string>
 </resources>

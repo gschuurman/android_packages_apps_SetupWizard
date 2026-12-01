@@ -64,4 +64,31 @@
     <string name="dark">Gelap</string>
     <string name="light">Terang</string>
     <string name="theme_preview">Pratinjau tema</string>
+
+    <string name="car_network_title">Hubungkan ke Wi-Fi</string>
+    <string name="car_network_connected">Terhubung ke %1$s.</string>
+    <string name="car_network_not_connected">Tidak terhubung. Melalui Wi-Fi Anda mendapatkan pembaruan software, waktu yang tepat, dan layanan online.</string>
+    <string name="car_network_action">Setelan Wi-Fi</string>
+    <string name="car_bluetooth_title">Sambungkan ponsel Anda</string>
+    <string name="car_bluetooth_paired">Tersambung: %1$s</string>
+    <string name="car_bluetooth_none">Belum ada ponsel yang disambungkan. Sambungkan ponsel untuk panggilan, media, dan Android Auto.</string>
+    <string name="car_bluetooth_action">Setelan Bluetooth</string>
+    <string name="car_lockscreen_title">Lindungi profil Anda</string>
+    <string name="car_lockscreen_set">Kunci layar telah disetel.</string>
+    <string name="car_lockscreen_none">Secara opsional, wajibkan PIN, pola, atau sandi untuk membuka kunci profil.</string>
+    <string name="car_lockscreen_action_set">Setel kunci layar</string>
+    <string name="car_lockscreen_action_change">Ubah kunci layar</string>
+    <string name="car_google_title">Tambahkan Akun Google Anda</string>
+    <string name="car_google_added">Login sebagai %1$s.</string>
+    <string name="car_google_none">Diperlukan untuk Play Store dan Android Auto.</string>
+    <string name="car_google_action">Tambahkan akun</string>
+    <string name="car_profile_title">Kami harus memanggil Anda siapa?</string>
+    <string name="car_profile_name_hint">Nama Anda</string>
+    <string name="car_units_title">Satuan</string>
+    <string name="car_units_distance">Jarak</string>
+    <string name="car_units_kilometers">Kilometer</string>
+    <string name="car_units_miles">Mil</string>
+    <string name="car_units_temperature">Suhu</string>
+    <string name="car_units_celsius">Celsius (°C)</string>
+    <string name="car_units_fahrenheit">Fahrenheit (°F)</string>
 </resources>

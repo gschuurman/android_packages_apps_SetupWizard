@@ -23,4 +23,31 @@
     <string name="setup_location">સ્થાન સેવાઓ</string>
     <string name="location_access_summary">તમારી લોકેશન માહિતી વાપરવાની <b>પરવાનગી માંગી હોય એવા ઍપ્સને છૂટ આપો</b>. આમાં તમારા હાલના લોકેશન અને ભૂતકાલીન લોકેશનોનો સમાવેશ થઈ શકે.</string>
     <string name="services_os_nav_keys_label">હાર્ડવેર કીને બદલે <b>સ્ક્રીન નૅવિગેશન કીનો ઉપયોગ કરો</b>.</string>
+
+    <string name="car_network_title">વાઇ-ફાઇ સાથે કનેક્ટ કરો</string>
+    <string name="car_network_connected">%1$s સાથે કનેક્ટ થયેલ છે.</string>
+    <string name="car_network_not_connected">કનેક્ટ થયેલ નથી. વાઇ-ફાઇથી તમને સૉફ્ટવેર અપડેટ, સાચો સમય અને ઑનલાઇન સેવાઓ મળે છે.</string>
+    <string name="car_network_action">વાઇ-ફાઇ સેટિંગ</string>
+    <string name="car_bluetooth_title">તમારો ફોન જોડો</string>
+    <string name="car_bluetooth_paired">જોડેલ: %1$s</string>
+    <string name="car_bluetooth_none">હજી સુધી કોઈ ફોન જોડેલ નથી. કૉલ, મીડિયા અને Android Auto માટે એક જોડો.</string>
+    <string name="car_bluetooth_action">બ્લૂટૂથ સેટિંગ</string>
+    <string name="car_lockscreen_title">તમારી પ્રોફાઇલ સુરક્ષિત કરો</string>
+    <string name="car_lockscreen_set">સ્ક્રીન લૉક સેટ કરેલું છે.</string>
+    <string name="car_lockscreen_none">ઇચ્છો તો પ્રોફાઇલ અનલૉક કરવા માટે પિન, પૅટર્ન અથવા પાસવર્ડ આવશ્યક બનાવો.</string>
+    <string name="car_lockscreen_action_set">સ્ક્રીન લૉક સેટ કરો</string>
+    <string name="car_lockscreen_action_change">સ્ક્રીન લૉક બદલો</string>
+    <string name="car_google_title">તમારું Google એકાઉન્ટ ઉમેરો</string>
+    <string name="car_google_added">%1$s તરીકે સાઇન ઇન કરેલું છે.</string>
+    <string name="car_google_none">Play Store અને Android Auto માટે જરૂરી.</string>
+    <string name="car_google_action">એકાઉન્ટ ઉમેરો</string>
+    <string name="car_profile_title">અમે તમને શું કહીને બોલાવીએ?</string>
+    <string name="car_profile_name_hint">તમારું નામ</string>
+    <string name="car_units_title">એકમો</string>
+    <string name="car_units_distance">અંતર</string>
+    <string name="car_units_kilometers">કિલોમીટર</string>
+    <string name="car_units_miles">માઇલ</string>
+    <string name="car_units_temperature">તાપમાન</string>
+    <string name="car_units_celsius">સેલ્સિયસ (°C)</string>
+    <string name="car_units_fahrenheit">ફેરનહાઇટ (°F)</string>
 </resources>

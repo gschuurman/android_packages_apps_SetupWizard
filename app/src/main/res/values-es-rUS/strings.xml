@@ -28,4 +28,31 @@
     <string name="setup_services">Características de LineageOS</string>
     <string name="services_help_improve_cm">Ayuda a mejorar <xliff:g id="name" example="LineageOS">%s</xliff:g></string>
     <string name="services_os_nav_keys_label"><b>Usar las teclas de navegación en pantalla</b> en vez de las teclas físicas.</string>
+
+    <string name="car_network_title">Conectarse a Wi-Fi</string>
+    <string name="car_network_connected">Conectado a %1$s.</string>
+    <string name="car_network_not_connected">Sin conexión. El Wi-Fi te proporciona actualizaciones de software, la hora correcta y servicios en línea.</string>
+    <string name="car_network_action">Configuración de Wi-Fi</string>
+    <string name="car_bluetooth_title">Vincular tu teléfono</string>
+    <string name="car_bluetooth_paired">Vinculado: %1$s</string>
+    <string name="car_bluetooth_none">Todavía no hay ningún teléfono vinculado. Vincula uno para llamadas, contenido multimedia y Android Auto.</string>
+    <string name="car_bluetooth_action">Configuración de Bluetooth</string>
+    <string name="car_lockscreen_title">Proteger tu perfil</string>
+    <string name="car_lockscreen_set">Hay un bloqueo de pantalla configurado.</string>
+    <string name="car_lockscreen_none">Opcionalmente, solicita un PIN, un patrón o una contraseña para desbloquear tu perfil.</string>
+    <string name="car_lockscreen_action_set">Configurar bloqueo de pantalla</string>
+    <string name="car_lockscreen_action_change">Cambiar bloqueo de pantalla</string>
+    <string name="car_google_title">Agregar tu cuenta de Google</string>
+    <string name="car_google_added">Sesión iniciada como %1$s.</string>
+    <string name="car_google_none">Necesaria para Play Store y Android Auto.</string>
+    <string name="car_google_action">Agregar cuenta</string>
+    <string name="car_profile_title">¿Cómo quieres que te llamemos?</string>
+    <string name="car_profile_name_hint">Tu nombre</string>
+    <string name="car_units_title">Unidades</string>
+    <string name="car_units_distance">Distancia</string>
+    <string name="car_units_kilometers">Kilómetros</string>
+    <string name="car_units_miles">Millas</string>
+    <string name="car_units_temperature">Temperatura</string>
+    <string name="car_units_celsius">Celsius (°C)</string>
+    <string name="car_units_fahrenheit">Fahrenheit (°F)</string>
 </resources>

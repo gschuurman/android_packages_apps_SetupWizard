@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: The LineageOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<!-- Automotive, first driver (sets up the device; see SetupWizardUtils.isOwner). No SIM, biometric, navigation, theme (the car decides day/night) or recovery pages. -->
+<WizardScript xmlns:wizard="http://schemas.android.com/apk/res/com.google.android.setupwizard"
+    wizard:firstAction="welcome">
+    <WizardAction
+        wizard:uri="intent:#Intent;action=org.lineageos.setupwizard.LINEAGE_WELCOME;end"
+        id="welcome">
+        <result wizard:name="skip" wizard:resultCode="1" />
+        <result wizard:action="locale" />
+    </WizardAction>
+    <WizardAction
+        wizard:uri="intent:#Intent;action=org.lineageos.setupwizard.LINEAGE_LOCALE;end"
+        id="locale">
+        <result wizard:action="network_setup" />
+    </WizardAction>
+    <WizardAction
+        wizard:uri="intent:#Intent;action=org.lineageos.setupwizard.CAR_NETWORK_SETUP;end"
+        id="network_setup">
+        <result wizard:action="datetime" />
+    </WizardAction>
+    <WizardAction
+        wizard:uri="intent:#Intent;action=org.lineageos.setupwizard.LINEAGE_DATETIME;end"
+        id="datetime">
+        <result wizard:action="bluetooth_setup" />
+    </WizardAction>
+    <WizardAction
+        wizard:uri="intent:#Intent;action=org.lineageos.setupwizard.CAR_BLUETOOTH_SETUP;end"
+        id="bluetooth_setup">
+        <result wizard:action="location_settings" />
+    </WizardAction>
+    <WizardAction
+        wizard:uri="intent:#Intent;action=org.lineageos.setupwizard.LINEAGE_LOCATION_SETTINGS;end"
+        id="location_settings">
+        <result wizard:action="profile" />
+    </WizardAction>
+    <WizardAction
+        wizard:uri="intent:#Intent;action=org.lineageos.setupwizard.CAR_PROFILE;end"
+        id="profile">
+        <result wizard:action="units" />
+    </WizardAction>
+    <WizardAction
+        wizard:uri="intent:#Intent;action=org.lineageos.setupwizard.CAR_UNITS;end"
+        id="units">
+        <result wizard:action="device_specific" />
+    </WizardAction>
+    <WizardAction
+        wizard:uri="intent:#Intent;action=org.lineageos.setupwizard.DEVICE_SPECIFIC;end"
+        id="device_specific">
+        <result wizard:action="lineage_settings" />
+    </WizardAction>
+    <WizardAction
+        wizard:uri="intent:#Intent;action=org.lineageos.setupwizard.LINEAGE_SETTINGS;end"
+        id="lineage_settings">
+        <result wizard:action="lockscreen_settings" />
+    </WizardAction>
+    <WizardAction
+        wizard:uri="intent:#Intent;action=org.lineageos.setupwizard.CAR_LOCKSCREEN_SETTINGS;end"
+        id="lockscreen_settings">
+        <result wizard:action="google_account" />
+    </WizardAction>
+    <WizardAction
+        wizard:uri="intent:#Intent;action=org.lineageos.setupwizard.GOOGLE_ACCOUNT;end"
+        id="google_account">
+        <result wizard:action="finish" />
+    </WizardAction>
+    <WizardAction
+        wizard:uri="intent:#Intent;action=org.lineageos.setupwizard.LINEAGE_SETUP_COMPLETE;end"
+        id="finish" />
+</WizardScript>

@@ -80,4 +80,31 @@
     <string name="swipe_up_to_go_home">Проведите вверх для перехода на главный экран</string>
     <string name="tap_home_to_go_home">Нажмите на значок посередине, чтобы перейти на главный экран</string>
     <string name="press_center_to_go_home">Нажмите на центральную кнопку, чтобы перейти на главный экран</string>
+
+    <string name="car_network_title">Подключитесь к Wi-Fi</string>
+    <string name="car_network_connected">Подключено к сети %1$s.</string>
+    <string name="car_network_not_connected">Нет подключения. Через Wi-Fi вы получаете обновления ПО, точное время и онлайн-сервисы.</string>
+    <string name="car_network_action">Настройки Wi-Fi</string>
+    <string name="car_bluetooth_title">Подключите телефон</string>
+    <string name="car_bluetooth_paired">Сопряжено: %1$s</string>
+    <string name="car_bluetooth_none">Телефон ещё не сопряжён. Подключите его для звонков, мультимедиа и Android Auto.</string>
+    <string name="car_bluetooth_action">Настройки Bluetooth</string>
+    <string name="car_lockscreen_title">Защитите профиль</string>
+    <string name="car_lockscreen_set">Блокировка экрана установлена.</string>
+    <string name="car_lockscreen_none">При желании запрашивайте PIN-код, графический ключ или пароль для разблокировки профиля.</string>
+    <string name="car_lockscreen_action_set">Настроить блокировку экрана</string>
+    <string name="car_lockscreen_action_change">Изменить блокировку экрана</string>
+    <string name="car_google_title">Добавьте аккаунт Google</string>
+    <string name="car_google_added">Выполнен вход как %1$s.</string>
+    <string name="car_google_none">Требуется для Play Маркета и Android Auto.</string>
+    <string name="car_google_action">Добавить аккаунт</string>
+    <string name="car_profile_title">Как к вам обращаться?</string>
+    <string name="car_profile_name_hint">Ваше имя</string>
+    <string name="car_units_title">Единицы измерения</string>
+    <string name="car_units_distance">Расстояние</string>
+    <string name="car_units_kilometers">Километры</string>
+    <string name="car_units_miles">Мили</string>
+    <string name="car_units_temperature">Температура</string>
+    <string name="car_units_celsius">Цельсий (°C)</string>
+    <string name="car_units_fahrenheit">Фаренгейт (°F)</string>
 </resources>

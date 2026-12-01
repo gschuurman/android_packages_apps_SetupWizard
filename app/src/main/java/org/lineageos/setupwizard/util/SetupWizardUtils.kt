@@ -61,6 +61,9 @@ object SetupWizardUtils {
     private const val COLOR_SOURCE_HOME = "home_wallpaper"
 
     private const val GMS_PACKAGE = "com.google.android.gms"
+
+    // CarSettings.Secure.KEY_SETUP_WIZARD_IN_PROGRESS: car SystemUI hides the system bars while set.
+    private const val CAR_SETUP_WIZARD_IN_PROGRESS = "android.car.SETUP_WIZARD_IN_PROGRESS"
     private const val GMS_SUW_PACKAGE = "com.google.android.setupwizard"
     private const val GMS_TV_SUW_PACKAGE = "com.google.android.tungsten.setupwraith"
     private const val UPDATER_PACKAGE = "org.lineageos.updater"
@@ -98,7 +101,42 @@ object SetupWizardUtils {
         return !featureHidden
     }
 
-    fun isOwner(): Boolean = UserHandle.myUserId() == 0
+    /**
+     * Whether this user gets the full, device-wide setup flow. That is the system user, except on
+     * headless system user devices (Android Automotive), where the system user never runs in the
+     * foreground and the first full user (the first driver) sets up the device instead.
+     */
+    fun isOwner(context: Context): Boolean {
+        if (!UserManager.isHeadlessSystemUserMode()) {
+            return UserHandle.myUserId() == UserHandle.USER_SYSTEM
+        }
+        val firstFullUser =
+            context
+                .getSystemService(UserManager::class.java)
+                .users
+                .filter { it.isFull && it.id != UserHandle.USER_SYSTEM }
+                .minOfOrNull { it.id } ?: UserHandle.USER_NULL
+        return UserHandle.myUserId() == firstFullUser
+    }
+
+    /** Headless system user devices set up the system user together with the first full user. */
+    fun isHeadlessSystemUser(): Boolean =
+        UserManager.isHeadlessSystemUserMode() && UserHandle.myUserId() == UserHandle.USER_SYSTEM
+
+    fun isAutomotive(context: Context): Boolean =
+        context.packageManager.hasSystemFeature(PackageManager.FEATURE_AUTOMOTIVE)
+
+    fun setCarSetupInProgress(context: Context, inProgress: Boolean) {
+        if (isAutomotive(context)) {
+            Settings.Secure.putInt(
+                context.contentResolver,
+                CAR_SETUP_WIZARD_IN_PROGRESS,
+                if (inProgress) 1 else 0,
+            )
+        }
+    }
+
+    fun hasGmsCore(context: Context): Boolean = isPackageInstalled(context, GMS_PACKAGE)
 
     fun isManagedProfile(context: Context): Boolean =
         context.getSystemService(UserManager::class.java).isManagedProfile()
@@ -216,6 +254,18 @@ object SetupWizardUtils {
         }
         restoreWallpaperColorSource(contentResolver)
         Settings.Secure.putInt(contentResolver, Settings.Secure.USER_SETUP_COMPLETE, 1)
+        if (
+            UserManager.isHeadlessSystemUserMode() && UserHandle.myUserId() != UserHandle.USER_SYSTEM
+        ) {
+            // The headless system user never runs the wizard: complete it together with this user.
+            Settings.Secure.putIntForUser(
+                contentResolver,
+                Settings.Secure.USER_SETUP_COMPLETE,
+                1,
+                UserHandle.USER_SYSTEM,
+            )
+        }
+        setCarSetupInProgress(context, false)
         if (hasLeanback(context)) {
             Settings.Secure.putInt(contentResolver, Settings.Secure.TV_USER_SETUP_COMPLETE, 1)
         }

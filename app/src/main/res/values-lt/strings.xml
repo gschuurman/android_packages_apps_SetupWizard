@@ -22,4 +22,31 @@
     <string name="setup_location">Vietovės paslaugos</string>
     <string name="location_access_summary"><b>Leisti programoms, kurios paprašė jūsų leidimo</b> naudoti jūsų vietos informaciją. Tai gali būti jūsų dabartinė buvimo vieta ir ankstesnės vietos.</string>
     <string name="services_os_nav_keys_label"><b>Naudokite ekrane rodomus naršymo klavišus</b> vietoj aparatūrinių klavišų.</string>
+
+    <string name="car_network_title">Prisijungti prie „Wi-Fi“</string>
+    <string name="car_network_connected">Prisijungta prie %1$s.</string>
+    <string name="car_network_not_connected">Neprisijungta. Per „Wi-Fi“ gaunami programinės įrangos naujiniai, tikslus laikas ir internetinės paslaugos.</string>
+    <string name="car_network_action">„Wi-Fi“ nustatymai</string>
+    <string name="car_bluetooth_title">Susieti telefoną</string>
+    <string name="car_bluetooth_paired">Susieta: %1$s</string>
+    <string name="car_bluetooth_none">Dar nėra susieto telefono. Susiekite jį skambučiams, medijai ir „Android Auto“.</string>
+    <string name="car_bluetooth_action">„Bluetooth“ nustatymai</string>
+    <string name="car_lockscreen_title">Apsaugokite savo profilį</string>
+    <string name="car_lockscreen_set">Nustatytas ekrano užraktas.</string>
+    <string name="car_lockscreen_none">Jei norite, reikalaukite PIN kodo, atrakinimo piešinio arba slaptažodžio profiliui atrakinti.</string>
+    <string name="car_lockscreen_action_set">Nustatyti ekrano užraktą</string>
+    <string name="car_lockscreen_action_change">Keisti ekrano užraktą</string>
+    <string name="car_google_title">Pridėkite „Google“ paskyrą</string>
+    <string name="car_google_added">Prisijungta kaip %1$s.</string>
+    <string name="car_google_none">Reikalinga „Play“ parduotuvei ir „Android Auto“.</string>
+    <string name="car_google_action">Pridėti paskyrą</string>
+    <string name="car_profile_title">Kaip jus vadinti?</string>
+    <string name="car_profile_name_hint">Jūsų vardas</string>
+    <string name="car_units_title">Vienetai</string>
+    <string name="car_units_distance">Atstumas</string>
+    <string name="car_units_kilometers">Kilometrai</string>
+    <string name="car_units_miles">Mylios</string>
+    <string name="car_units_temperature">Temperatūra</string>
+    <string name="car_units_celsius">Celsijaus (°C)</string>
+    <string name="car_units_fahrenheit">Farenheito (°F)</string>
 </resources>

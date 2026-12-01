@@ -9,6 +9,7 @@ package org.lineageos.setupwizard
 import android.content.Intent
 import android.content.Intent.FLAG_GRANT_READ_URI_PERMISSION
 import android.os.Bundle
+import android.os.UserManager
 import android.util.Log
 import androidx.appcompat.app.AppCompatActivity
 import org.lineageos.setupwizard.util.SetupWizardUtils
@@ -25,11 +26,24 @@ class SetupWizardActivity : AppCompatActivity() {
             finish()
             return
         }
+        if (SetupWizardUtils.isHeadlessSystemUser()) {
+            // Never in the foreground; set up together with the first full user (see isOwner).
+            SetupWizardUtils.disableHome(this)
+            finish()
+            return
+        }
+        if (!getSystemService(UserManager::class.java).isUserUnlocked) {
+            // Direct boot: wait for the unlock on a visible page (see WaitForUnlockActivity).
+            startActivity(Intent(this, WaitForUnlockActivity::class.java))
+            finish()
+            return
+        }
+        SetupWizardUtils.setCarSetupInProgress(this, true)
         SetupWizardUtils.enableComponent(this, WizardManager::class.java)
         SetupWizardUtils.enableGesturalNavigation(this)
         val scriptUri =
             when {
-                SetupWizardUtils.isOwner() -> R.string.lineage_wizard_script_uri
+                SetupWizardUtils.isOwner(this) -> R.string.lineage_wizard_script_uri
                 SetupWizardUtils.isManagedProfile(this) ->
                     R.string.lineage_wizard_script_managed_profile_uri
                 else -> R.string.lineage_wizard_script_user_uri

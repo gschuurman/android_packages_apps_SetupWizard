@@ -33,4 +33,31 @@
     <string name="setup_services">LineageOS-ominaisuudet</string>
     <string name="services_help_improve_cm">Auta parantamaan <xliff:g id="name" example="LineageOS">%s</xliff:g>ia</string>
     <string name="services_os_nav_keys_label"><b>Käytä näytön navigointipalkkia</b> fyysisten näppäinten sijaan.</string>
+
+    <string name="car_network_title">Yhdistä Wi-Fi-verkkoon</string>
+    <string name="car_network_connected">Yhdistetty verkkoon %1$s.</string>
+    <string name="car_network_not_connected">Ei yhteyttä. Wi-Fin kautta saat ohjelmistopäivitykset, oikean ajan ja verkkopalvelut.</string>
+    <string name="car_network_action">Wi-Fi-asetukset</string>
+    <string name="car_bluetooth_title">Muodosta laitepari puhelimen kanssa</string>
+    <string name="car_bluetooth_paired">Laitepari: %1$s</string>
+    <string name="car_bluetooth_none">Yhtään puhelinta ei ole vielä yhdistetty. Muodosta laitepari puheluita, mediaa ja Android Autoa varten.</string>
+    <string name="car_bluetooth_action">Bluetooth-asetukset</string>
+    <string name="car_lockscreen_title">Suojaa profiilisi</string>
+    <string name="car_lockscreen_set">Näytön lukitus on asetettu.</string>
+    <string name="car_lockscreen_none">Vaadi halutessasi PIN-koodi, kuvio tai salasana profiilin avaamiseen.</string>
+    <string name="car_lockscreen_action_set">Aseta näytön lukitus</string>
+    <string name="car_lockscreen_action_change">Vaihda näytön lukitus</string>
+    <string name="car_google_title">Lisää Google-tilisi</string>
+    <string name="car_google_added">Kirjautunut käyttäjänä %1$s.</string>
+    <string name="car_google_none">Tarvitaan Play Kaupan ja Android Auton käyttöön.</string>
+    <string name="car_google_action">Lisää tili</string>
+    <string name="car_profile_title">Miksi saamme kutsua sinua?</string>
+    <string name="car_profile_name_hint">Nimesi</string>
+    <string name="car_units_title">Yksiköt</string>
+    <string name="car_units_distance">Etäisyys</string>
+    <string name="car_units_kilometers">Kilometrit</string>
+    <string name="car_units_miles">Mailit</string>
+    <string name="car_units_temperature">Lämpötila</string>
+    <string name="car_units_celsius">Celsius (°C)</string>
+    <string name="car_units_fahrenheit">Fahrenheit (°F)</string>
 </resources>

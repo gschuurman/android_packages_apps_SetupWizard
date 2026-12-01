@@ -14,6 +14,7 @@ import android.provider.Settings
 import com.google.android.setupdesign.items.SwitchItem
 import org.lineageos.setupwizard.R
 import org.lineageos.setupwizard.base.BaseSetupWizardActivity
+import org.lineageos.setupwizard.util.SetupWizardUtils
 
 class LocationSettingsActivity : BaseSetupWizardActivity() {
 
@@ -31,7 +32,10 @@ class LocationSettingsActivity : BaseSetupWizardActivity() {
         super.onCreate(savedInstanceState)
         setDescriptionText(getString(R.string.location_summary))
 
-        locationAgpsAccess.isVisible = userManager.isMainUser
+        // Headless system user devices (Automotive) have no main user: the owner decides.
+        locationAgpsAccess.isVisible =
+            userManager.isMainUser ||
+                (UserManager.isHeadlessSystemUserMode() && SetupWizardUtils.isOwner(this))
 
         itemAdapter.setOnItemSelectedListener { item ->
             if (item is SwitchItem) {

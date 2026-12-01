@@ -80,4 +80,31 @@
     <string name="swipe_up_to_go_home">Przesuń w górę, aby wrócić do ekranu głównego</string>
     <string name="tap_home_to_go_home">Dotknij środkowej ikony nawigacji, aby przejść do ekranu głównego</string>
     <string name="press_center_to_go_home">Naciśnij środkowy przycisk nawigacji, aby wrócić do ekranu głównego</string>
+
+    <string name="car_network_title">Połącz z Wi-Fi</string>
+    <string name="car_network_connected">Połączono z %1$s.</string>
+    <string name="car_network_not_connected">Brak połączenia. Przez Wi-Fi otrzymujesz aktualizacje oprogramowania, prawidłowy czas i usługi online.</string>
+    <string name="car_network_action">Ustawienia Wi-Fi</string>
+    <string name="car_bluetooth_title">Sparuj telefon</string>
+    <string name="car_bluetooth_paired">Sparowano: %1$s</string>
+    <string name="car_bluetooth_none">Nie sparowano jeszcze żadnego telefonu. Sparuj telefon, aby korzystać z połączeń, multimediów i Android Auto.</string>
+    <string name="car_bluetooth_action">Ustawienia Bluetooth</string>
+    <string name="car_lockscreen_title">Chroń swój profil</string>
+    <string name="car_lockscreen_set">Ustawiono blokadę ekranu.</string>
+    <string name="car_lockscreen_none">Opcjonalnie wymagaj kodu PIN, wzoru lub hasła do odblokowania profilu.</string>
+    <string name="car_lockscreen_action_set">Ustaw blokadę ekranu</string>
+    <string name="car_lockscreen_action_change">Zmień blokadę ekranu</string>
+    <string name="car_google_title">Dodaj konto Google</string>
+    <string name="car_google_added">Zalogowano jako %1$s.</string>
+    <string name="car_google_none">Wymagane do korzystania ze Sklepu Play i Android Auto.</string>
+    <string name="car_google_action">Dodaj konto</string>
+    <string name="car_profile_title">Jak mamy się do Ciebie zwracać?</string>
+    <string name="car_profile_name_hint">Twoje imię</string>
+    <string name="car_units_title">Jednostki</string>
+    <string name="car_units_distance">Odległość</string>
+    <string name="car_units_kilometers">Kilometry</string>
+    <string name="car_units_miles">Mile</string>
+    <string name="car_units_temperature">Temperatura</string>
+    <string name="car_units_celsius">Celsjusz (°C)</string>
+    <string name="car_units_fahrenheit">Fahrenheit (°F)</string>
 </resources>

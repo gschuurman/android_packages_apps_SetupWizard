@@ -33,4 +33,31 @@
     <string name="setup_services">LineageOS funkcie</string>
     <string name="services_help_improve_cm">Pomôžte vylepšiť <xliff:g id="name" example="LineageOS">%s</xliff:g></string>
     <string name="services_os_nav_keys_label"><b>Používajte navigačné tlačidlá na obrazovke</b> namiesto hardvérových tlačidiel.</string>
+
+    <string name="car_network_title">Pripojiť k Wi-Fi</string>
+    <string name="car_network_connected">Pripojené k %1$s.</string>
+    <string name="car_network_not_connected">Nepripojené. Cez Wi-Fi získate aktualizácie softvéru, správny čas a online služby.</string>
+    <string name="car_network_action">Nastavenia Wi-Fi</string>
+    <string name="car_bluetooth_title">Spárovať telefón</string>
+    <string name="car_bluetooth_paired">Spárované: %1$s</string>
+    <string name="car_bluetooth_none">Zatiaľ nie je spárovaný žiadny telefón. Spárujte telefón pre hovory, médiá a Android Auto.</string>
+    <string name="car_bluetooth_action">Nastavenia Bluetooth</string>
+    <string name="car_lockscreen_title">Chráňte svoj profil</string>
+    <string name="car_lockscreen_set">Zámka obrazovky je nastavená.</string>
+    <string name="car_lockscreen_none">Voliteľne vyžadovať PIN, vzor alebo heslo na odomknutie profilu.</string>
+    <string name="car_lockscreen_action_set">Nastaviť zámku obrazovky</string>
+    <string name="car_lockscreen_action_change">Zmeniť zámku obrazovky</string>
+    <string name="car_google_title">Pridať účet Google</string>
+    <string name="car_google_added">Prihlásené ako %1$s.</string>
+    <string name="car_google_none">Vyžaduje sa pre Obchod Play a Android Auto.</string>
+    <string name="car_google_action">Pridať účet</string>
+    <string name="car_profile_title">Ako vás máme oslovovať?</string>
+    <string name="car_profile_name_hint">Vaše meno</string>
+    <string name="car_units_title">Jednotky</string>
+    <string name="car_units_distance">Vzdialenosť</string>
+    <string name="car_units_kilometers">Kilometre</string>
+    <string name="car_units_miles">Míle</string>
+    <string name="car_units_temperature">Teplota</string>
+    <string name="car_units_celsius">Celzius (°C)</string>
+    <string name="car_units_fahrenheit">Fahrenheit (°F)</string>
 </resources>

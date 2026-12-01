@@ -27,4 +27,31 @@
     <string name="setup_services">LineageOS ezaugarriak</string>
     <string name="services_help_improve_cm">Lagundu <xliff:g id="name" example="LineageOS">%s</xliff:g> hobetzen</string>
     <string name="services_os_nav_keys_label"><b>Erabili pantailako nabigazio teklak</b> hardware teklen ordez.</string>
+
+    <string name="car_network_title">Konektatu wifira</string>
+    <string name="car_network_connected">%1$s sarera konektatuta.</string>
+    <string name="car_network_not_connected">Konektatu gabe. Wifiari esker, software-eguneratzeak, ordu zuzena eta lineako zerbitzuak lortuko dituzu.</string>
+    <string name="car_network_action">Wifi-ezarpenak</string>
+    <string name="car_bluetooth_title">Parekatu telefonoa</string>
+    <string name="car_bluetooth_paired">Parekatuta: %1$s</string>
+    <string name="car_bluetooth_none">Oraindik ez dago telefonorik parekatuta. Parekatu bat deietarako, multimediarako eta Android Auto-rako.</string>
+    <string name="car_bluetooth_action">Bluetooth-ezarpenak</string>
+    <string name="car_lockscreen_title">Babestu zure profila</string>
+    <string name="car_lockscreen_set">Pantailaren blokeoa ezarrita dago.</string>
+    <string name="car_lockscreen_none">Aukeran, eskatu PIN bat, eredu bat edo pasahitz bat profila desblokeatzeko.</string>
+    <string name="car_lockscreen_action_set">Ezarri pantailaren blokeoa</string>
+    <string name="car_lockscreen_action_change">Aldatu pantailaren blokeoa</string>
+    <string name="car_google_title">Gehitu zure Google kontua</string>
+    <string name="car_google_added">%1$s gisa hasi duzu saioa.</string>
+    <string name="car_google_none">Play Store eta Android Auto erabiltzeko behar da.</string>
+    <string name="car_google_action">Gehitu kontua</string>
+    <string name="car_profile_title">Nola deitu behar dizugu?</string>
+    <string name="car_profile_name_hint">Zure izena</string>
+    <string name="car_units_title">Unitateak</string>
+    <string name="car_units_distance">Distantzia</string>
+    <string name="car_units_kilometers">Kilometroak</string>
+    <string name="car_units_miles">Miliak</string>
+    <string name="car_units_temperature">Tenperatura</string>
+    <string name="car_units_celsius">Celsius (°C)</string>
+    <string name="car_units_fahrenheit">Fahrenheit (°F)</string>
 </resources>
