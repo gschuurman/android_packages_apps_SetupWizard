@@ -22,4 +22,31 @@
     <string name="setup_location">Atrašanās vietas pakalpojumi</string>
     <string name="location_access_summary"><b>Atļaut lietotnēm kas ir lūgušas atļauju</b> izmantot Jūsu atrašanās vietu. Tas var ietvert Jūsu pašreizējo atrašanās vietu vai kādu no iepriekšējām.</string>
     <string name="services_os_nav_keys_label"><b>Izmantot ekrānā redzamos navigācijas taustiņus</b> fizisko taustiņu vietā.</string>
+
+    <string name="car_network_title">Izveidot savienojumu ar Wi-Fi</string>
+    <string name="car_network_connected">Izveidots savienojums ar %1$s.</string>
+    <string name="car_network_not_connected">Nav savienojuma. Wi-Fi nodrošina programmatūras atjauninājumus, pareizu laiku un tiešsaistes pakalpojumus.</string>
+    <string name="car_network_action">Wi-Fi iestatījumi</string>
+    <string name="car_bluetooth_title">Savienot pārī tālruni</string>
+    <string name="car_bluetooth_paired">Savienots pārī: %1$s</string>
+    <string name="car_bluetooth_none">Neviens tālrunis vēl nav savienots pārī. Savienojiet tālruni zvaniem, multividei un Android Auto.</string>
+    <string name="car_bluetooth_action">Bluetooth iestatījumi</string>
+    <string name="car_lockscreen_title">Aizsargājiet savu profilu</string>
+    <string name="car_lockscreen_set">Ir iestatīta ekrāna bloķēšana.</string>
+    <string name="car_lockscreen_none">Pēc izvēles pieprasiet PIN, kombināciju vai paroli profila atbloķēšanai.</string>
+    <string name="car_lockscreen_action_set">Iestatīt ekrāna bloķēšanu</string>
+    <string name="car_lockscreen_action_change">Mainīt ekrāna bloķēšanu</string>
+    <string name="car_google_title">Pievienot savu Google kontu</string>
+    <string name="car_google_added">Pierakstījies kā %1$s.</string>
+    <string name="car_google_none">Nepieciešams Play veikalam un Android Auto.</string>
+    <string name="car_google_action">Pievienot kontu</string>
+    <string name="car_profile_title">Kā jūs saukt?</string>
+    <string name="car_profile_name_hint">Jūsu vārds</string>
+    <string name="car_units_title">Mērvienības</string>
+    <string name="car_units_distance">Attālums</string>
+    <string name="car_units_kilometers">Kilometri</string>
+    <string name="car_units_miles">Jūdzes</string>
+    <string name="car_units_temperature">Temperatūra</string>
+    <string name="car_units_celsius">Celsija (°C)</string>
+    <string name="car_units_fahrenheit">Fārenheita (°F)</string>
 </resources>

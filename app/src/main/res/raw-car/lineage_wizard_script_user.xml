@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: The LineageOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<!-- Automotive, additional drivers: per-user pages only. -->
+<WizardScript xmlns:wizard="http://schemas.android.com/apk/res/com.google.android.setupwizard"
+    wizard:firstAction="welcome">
+    <WizardAction
+        wizard:uri="intent:#Intent;action=org.lineageos.setupwizard.LINEAGE_WELCOME;end"
+        id="welcome">
+        <result wizard:name="skip" wizard:resultCode="1" />
+        <result wizard:action="bluetooth_setup" />
+    </WizardAction>
+    <WizardAction
+        wizard:uri="intent:#Intent;action=org.lineageos.setupwizard.CAR_BLUETOOTH_SETUP;end"
+        id="bluetooth_setup">
+        <result wizard:action="location_settings" />
+    </WizardAction>
+    <WizardAction
+        wizard:uri="intent:#Intent;action=org.lineageos.setupwizard.LINEAGE_LOCATION_SETTINGS;end"
+        id="location_settings">
+        <result wizard:action="profile" />
+    </WizardAction>
+    <WizardAction
+        wizard:uri="intent:#Intent;action=org.lineageos.setupwizard.CAR_PROFILE;end"
+        id="profile">
+        <result wizard:action="lockscreen_settings" />
+    </WizardAction>
+    <WizardAction
+        wizard:uri="intent:#Intent;action=org.lineageos.setupwizard.CAR_LOCKSCREEN_SETTINGS;end"
+        id="lockscreen_settings">
+        <result wizard:action="google_account" />
+    </WizardAction>
+    <WizardAction
+        wizard:uri="intent:#Intent;action=org.lineageos.setupwizard.GOOGLE_ACCOUNT;end"
+        id="google_account">
+        <result wizard:action="finish" />
+    </WizardAction>
+    <WizardAction
+        wizard:uri="intent:#Intent;action=org.lineageos.setupwizard.LINEAGE_SETUP_COMPLETE;end"
+        id="finish" />
+</WizardScript>

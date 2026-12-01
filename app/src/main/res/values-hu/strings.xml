@@ -80,4 +80,31 @@
     <string name="swipe_up_to_go_home">Kezdőoldal felfelé csúsztatással</string>
     <string name="tap_home_to_go_home">Kezdőoldal a középső navigációs ikon megérintésével</string>
     <string name="press_center_to_go_home">Kezdőoldal a középső navigációs ikon megnyomásával</string>
+
+    <string name="car_network_title">Csatlakozás Wi-Fi-hálózathoz</string>
+    <string name="car_network_connected">Csatlakozva: %1$s.</string>
+    <string name="car_network_not_connected">Nincs kapcsolat. Wi-Fin keresztül kapod meg a szoftverfrissítéseket, a pontos időt és az online szolgáltatásokat.</string>
+    <string name="car_network_action">Wi-Fi-beállítások</string>
+    <string name="car_bluetooth_title">Telefon párosítása</string>
+    <string name="car_bluetooth_paired">Párosítva: %1$s</string>
+    <string name="car_bluetooth_none">Még nincs párosított telefon. Párosíts egyet a hívásokhoz, a médiához és az Android Autóhoz.</string>
+    <string name="car_bluetooth_action">Bluetooth-beállítások</string>
+    <string name="car_lockscreen_title">Profil védelme</string>
+    <string name="car_lockscreen_set">Képernyőzár beállítva.</string>
+    <string name="car_lockscreen_none">Igény szerint PIN-kód, minta vagy jelszó kérése a profil feloldásához.</string>
+    <string name="car_lockscreen_action_set">Képernyőzár beállítása</string>
+    <string name="car_lockscreen_action_change">Képernyőzár módosítása</string>
+    <string name="car_google_title">Google-fiók hozzáadása</string>
+    <string name="car_google_added">Bejelentkezve mint %1$s.</string>
+    <string name="car_google_none">A Play Áruházhoz és az Android Autóhoz szükséges.</string>
+    <string name="car_google_action">Fiók hozzáadása</string>
+    <string name="car_profile_title">Hogyan szólíthatunk?</string>
+    <string name="car_profile_name_hint">A neved</string>
+    <string name="car_units_title">Mértékegységek</string>
+    <string name="car_units_distance">Távolság</string>
+    <string name="car_units_kilometers">Kilométer</string>
+    <string name="car_units_miles">Mérföld</string>
+    <string name="car_units_temperature">Hőmérséklet</string>
+    <string name="car_units_celsius">Celsius (°C)</string>
+    <string name="car_units_fahrenheit">Fahrenheit (°F)</string>
 </resources>

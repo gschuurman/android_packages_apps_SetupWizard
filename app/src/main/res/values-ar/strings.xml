@@ -43,4 +43,31 @@
     <string name="gesture_navigation">التنقل بالإيماءات</string>
     <string name="navbar_navigation">التنقل باستخدام ثلاثة أزرار</string>
     <string name="hide_gesture_hint">إخفاء تلميحات التنقل الإيمائي</string>
+
+    <string name="car_network_title">الاتصال بشبكة Wi-Fi</string>
+    <string name="car_network_connected">متصل بـ %1$s.</string>
+    <string name="car_network_not_connected">غير متصل. تتيح لك شبكة Wi-Fi الحصول على تحديثات البرامج والوقت الصحيح والخدمات عبر الإنترنت.</string>
+    <string name="car_network_action">إعدادات Wi-Fi</string>
+    <string name="car_bluetooth_title">إقران هاتفك</string>
+    <string name="car_bluetooth_paired">تم الإقران: %1$s</string>
+    <string name="car_bluetooth_none">لم يتم إقران أي هاتف بعد. أقرن هاتفًا لإجراء المكالمات وتشغيل الوسائط واستخدام Android Auto.</string>
+    <string name="car_bluetooth_action">إعدادات البلوتوث</string>
+    <string name="car_lockscreen_title">حماية ملفك الشخصي</string>
+    <string name="car_lockscreen_set">تم ضبط قفل الشاشة.</string>
+    <string name="car_lockscreen_none">يمكنك اختياريًا طلب رقم تعريف شخصي أو نقش أو كلمة مرور لفتح قفل ملفك الشخصي.</string>
+    <string name="car_lockscreen_action_set">ضبط قفل الشاشة</string>
+    <string name="car_lockscreen_action_change">تغيير قفل الشاشة</string>
+    <string name="car_google_title">إضافة حسابك على Google</string>
+    <string name="car_google_added">تم تسجيل الدخول باسم %1$s.</string>
+    <string name="car_google_none">مطلوب لمتجر Play وAndroid Auto.</string>
+    <string name="car_google_action">إضافة حساب</string>
+    <string name="car_profile_title">بماذا نناديك؟</string>
+    <string name="car_profile_name_hint">اسمك</string>
+    <string name="car_units_title">الوحدات</string>
+    <string name="car_units_distance">المسافة</string>
+    <string name="car_units_kilometers">كيلومترات</string>
+    <string name="car_units_miles">أميال</string>
+    <string name="car_units_temperature">درجة الحرارة</string>
+    <string name="car_units_celsius">درجة مئوية (°C)</string>
+    <string name="car_units_fahrenheit">فهرنهايت (°F)</string>
 </resources>

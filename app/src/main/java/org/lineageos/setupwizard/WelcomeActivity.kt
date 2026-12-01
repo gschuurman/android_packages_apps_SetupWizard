@@ -8,6 +8,7 @@ package org.lineageos.setupwizard
 import android.content.Intent
 import android.os.Build
 import android.os.Bundle
+import android.provider.Settings
 import android.util.TypedValue
 import android.view.View
 import android.view.ViewGroup
@@ -54,7 +55,13 @@ class WelcomeActivity : SubBaseActivity() {
 
         findViewById<View>(R.id.start).setOnClickListener { onNextPressed() }
         findViewById<View>(R.id.launch_accessibility).setOnClickListener {
-            startSubactivity(Intent(ACTION_ACCESSIBILITY_SETTINGS))
+            if (SetupWizardUtils.isAutomotive(this)) {
+                // Car Settings has no setup-flow accessibility screen; it returns RESULT_CANCELED
+                // on back, so don't treat it as a subactivity.
+                startActivity(Intent(Settings.ACTION_ACCESSIBILITY_SETTINGS))
+            } else {
+                startSubactivity(Intent(ACTION_ACCESSIBILITY_SETTINGS))
+            }
         }
 
         val welcomeTitle: TextView = findViewById(R.id.welcome_title)

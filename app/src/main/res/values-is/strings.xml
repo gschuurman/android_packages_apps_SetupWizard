@@ -63,4 +63,31 @@
     <string name="swipe_up_to_go_home">Strjúka upp til að fara á heimaskjá</string>
     <string name="tap_home_to_go_home">Ýta á leiðsagnartákn á miðju til að fara á heimaskjá</string>
     <string name="press_center_to_go_home">Ýttu á miðjuhnappinn til að fara á heimaskjá</string>
+
+    <string name="car_network_title">Tengjast Wi-Fi</string>
+    <string name="car_network_connected">Tengt við %1$s.</string>
+    <string name="car_network_not_connected">Ekki tengt. Wi-Fi veitir þér hugbúnaðaruppfærslur, réttan tíma og netþjónustur.</string>
+    <string name="car_network_action">Wi-Fi stillingar</string>
+    <string name="car_bluetooth_title">Para símann þinn</string>
+    <string name="car_bluetooth_paired">Parað: %1$s</string>
+    <string name="car_bluetooth_none">Enginn sími hefur verið paraður enn. Paraðu síma fyrir símtöl, margmiðlun og Android Auto.</string>
+    <string name="car_bluetooth_action">Bluetooth-stillingar</string>
+    <string name="car_lockscreen_title">Verndaðu prófílinn þinn</string>
+    <string name="car_lockscreen_set">Skjálás hefur verið stilltur.</string>
+    <string name="car_lockscreen_none">Krefstu ef þú vilt PIN-númers, mynsturs eða aðgangsorðs til að taka prófílinn úr lás.</string>
+    <string name="car_lockscreen_action_set">Stilla skjálás</string>
+    <string name="car_lockscreen_action_change">Breyta skjálás</string>
+    <string name="car_google_title">Bættu við Google-reikningnum þínum</string>
+    <string name="car_google_added">Skráð(ur) inn sem %1$s.</string>
+    <string name="car_google_none">Nauðsynlegt fyrir Play Store og Android Auto.</string>
+    <string name="car_google_action">Bæta við reikningi</string>
+    <string name="car_profile_title">Hvað eigum við að kalla þig?</string>
+    <string name="car_profile_name_hint">Nafnið þitt</string>
+    <string name="car_units_title">Einingar</string>
+    <string name="car_units_distance">Fjarlægð</string>
+    <string name="car_units_kilometers">Kílómetrar</string>
+    <string name="car_units_miles">Mílur</string>
+    <string name="car_units_temperature">Hitastig</string>
+    <string name="car_units_celsius">Celsíus (°C)</string>
+    <string name="car_units_fahrenheit">Fahrenheit (°F)</string>
 </resources>

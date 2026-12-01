@@ -115,4 +115,32 @@
     <string name="swipe_up_to_go_home">Swipe up to go home</string>
     <string name="tap_home_to_go_home">Tap the center nav icon to go home</string>
     <string name="press_center_to_go_home">Press the center button to go home</string>
+
+    <!-- Automotive -->
+    <string name="car_network_title">Connect to Wi‑Fi</string>
+    <string name="car_network_connected">Connected to <xliff:g id="network">%1$s</xliff:g>.</string>
+    <string name="car_network_not_connected">Not connected. Wi‑Fi gets you software updates, the correct time and online services.</string>
+    <string name="car_network_action">Wi‑Fi settings</string>
+    <string name="car_bluetooth_title">Pair your phone</string>
+    <string name="car_bluetooth_paired">Paired: <xliff:g id="devices">%1$s</xliff:g></string>
+    <string name="car_bluetooth_none">No phone paired yet. Pair one for calls, media and Android Auto.</string>
+    <string name="car_bluetooth_action">Bluetooth settings</string>
+    <string name="car_lockscreen_title">Protect your profile</string>
+    <string name="car_lockscreen_set">A screen lock is set.</string>
+    <string name="car_lockscreen_none">Optionally require a PIN, pattern or password to unlock your profile.</string>
+    <string name="car_lockscreen_action_set">Set screen lock</string>
+    <string name="car_lockscreen_action_change">Change screen lock</string>
+    <string name="car_google_title">Add your Google account</string>
+    <string name="car_google_added">Signed in as <xliff:g id="account">%1$s</xliff:g>.</string>
+    <string name="car_google_none">Needed for the Play Store and Android Auto.</string>
+    <string name="car_google_action">Add account</string>
+    <string name="car_profile_title">What should we call you?</string>
+    <string name="car_profile_name_hint">Your name</string>
+    <string name="car_units_title">Units</string>
+    <string name="car_units_distance">Distance</string>
+    <string name="car_units_kilometers">Kilometers</string>
+    <string name="car_units_miles">Miles</string>
+    <string name="car_units_temperature">Temperature</string>
+    <string name="car_units_celsius">Celsius (°C)</string>
+    <string name="car_units_fahrenheit">Fahrenheit (°F)</string>
 </resources>

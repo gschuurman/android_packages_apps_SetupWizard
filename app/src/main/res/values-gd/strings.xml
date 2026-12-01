@@ -36,4 +36,31 @@
     <string name="services_help_improve_cm">Cuidich gus piseach a thoirt air <xliff:g id="name" example="LineageOS">%s</xliff:g></string>
     <string name="services_metrics_label"><xliff:g id="name" example="Help improve LineageOS">%1$s</xliff:g> is tu a’ cur dàta na diagnosachd ’s a’ chleachdaidh gu <xliff:g id="name" example="LineageOS">%2$s</xliff:g> gu fèin-obrachail. Cha ghabh an dàta sin a chleachdadh airson d’ aithneachadh agus bheir e cuideachadh dha na sgiobaidhean a bhios ag obair air rudan mar beatha a’ bhataraidh, dèanadas nan aplacaidean agus gleusan <xliff:g id="name" example="LineageOS">%3$s</xliff:g> ùra.</string>
     <string name="services_os_nav_keys_label"><b>Cleachd iuchraichean seòladaireachd air an sgrìn</b> seach iuchraichean bathair-chruaidh.</string>
+
+    <string name="car_network_title">Ceangail ri WiFi</string>
+    <string name="car_network_connected">Ceangailte ri %1$s.</string>
+    <string name="car_network_not_connected">Gun cheangal. Gheibh thu ùrachaidhean bathair-bhog, an t-àm ceart is seirbheisean air loidhne slighe WiFi.</string>
+    <string name="car_network_action">Roghainnean WiFi</string>
+    <string name="car_bluetooth_title">Paidhrich am fòn agad</string>
+    <string name="car_bluetooth_paired">Paidhrichte: %1$s</string>
+    <string name="car_bluetooth_none">Cha deach fòn a phaidhreachadh fhathast. Paidhrich fear airson gairmean, meadhanan is Android Auto.</string>
+    <string name="car_bluetooth_action">Roghainnean Bluetooth</string>
+    <string name="car_lockscreen_title">Dìon a’ phròifil agad</string>
+    <string name="car_lockscreen_set">Chaidh glas-sgrìn a shuidheachadh.</string>
+    <string name="car_lockscreen_none">Ma thogras tu, iarr PIN, pàtran no facal-faire airson a’ phròifil a thoirt às a’ ghlas.</string>
+    <string name="car_lockscreen_action_set">Suidhich glas-sgrìn</string>
+    <string name="car_lockscreen_action_change">Atharraich a’ ghlas-sgrìn</string>
+    <string name="car_google_title">Cuir an cunntas Google agad ris</string>
+    <string name="car_google_added">Air do chlàradh a-steach mar %1$s.</string>
+    <string name="car_google_none">Riatanach airson Play Store is Android Auto.</string>
+    <string name="car_google_action">Cuir cunntas ris</string>
+    <string name="car_profile_title">Dè a chanas sinn riut?</string>
+    <string name="car_profile_name_hint">D’ ainm</string>
+    <string name="car_units_title">Aonadan</string>
+    <string name="car_units_distance">Astar</string>
+    <string name="car_units_kilometers">Cilemeatairean</string>
+    <string name="car_units_miles">Mìltean</string>
+    <string name="car_units_temperature">Teòthachd</string>
+    <string name="car_units_celsius">Celsius (°C)</string>
+    <string name="car_units_fahrenheit">Fahrenheit (°F)</string>
 </resources>

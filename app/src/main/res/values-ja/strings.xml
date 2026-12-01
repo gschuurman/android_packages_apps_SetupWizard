@@ -80,4 +80,31 @@
     <string name="swipe_up_to_go_home">上にスワイプしてホームに戻る</string>
     <string name="tap_home_to_go_home">中央のナビアイコンをタップしてホームに戻る</string>
     <string name="press_center_to_go_home">中央ボタンを押してホームに戻る</string>
+
+    <string name="car_network_title">Wi-Fi に接続</string>
+    <string name="car_network_connected">%1$s に接続しています。</string>
+    <string name="car_network_not_connected">接続されていません。Wi-Fi に接続すると、ソフトウェア アップデート、正確な時刻、オンライン サービスを利用できます。</string>
+    <string name="car_network_action">Wi-Fi の設定</string>
+    <string name="car_bluetooth_title">スマートフォンをペア設定</string>
+    <string name="car_bluetooth_paired">ペア設定済み: %1$s</string>
+    <string name="car_bluetooth_none">まだスマートフォンがペア設定されていません。通話、メディア、Android Auto 用にペア設定してください。</string>
+    <string name="car_bluetooth_action">Bluetooth の設定</string>
+    <string name="car_lockscreen_title">プロファイルを保護</string>
+    <string name="car_lockscreen_set">画面ロックが設定されています。</string>
+    <string name="car_lockscreen_none">必要に応じて、プロファイルのロック解除に PIN、パターン、パスワードを要求できます。</string>
+    <string name="car_lockscreen_action_set">画面ロックを設定</string>
+    <string name="car_lockscreen_action_change">画面ロックを変更</string>
+    <string name="car_google_title">Google アカウントを追加</string>
+    <string name="car_google_added">%1$s としてログインしています。</string>
+    <string name="car_google_none">Play ストアと Android Auto に必要です。</string>
+    <string name="car_google_action">アカウントを追加</string>
+    <string name="car_profile_title">お名前を教えてください</string>
+    <string name="car_profile_name_hint">名前</string>
+    <string name="car_units_title">単位</string>
+    <string name="car_units_distance">距離</string>
+    <string name="car_units_kilometers">キロメートル</string>
+    <string name="car_units_miles">マイル</string>
+    <string name="car_units_temperature">温度</string>
+    <string name="car_units_celsius">摂氏（°C）</string>
+    <string name="car_units_fahrenheit">華氏（°F）</string>
 </resources>

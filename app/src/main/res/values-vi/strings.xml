@@ -80,4 +80,31 @@
     <string name="swipe_up_to_go_home">Vuốt lên để về màn hình chính</string>
     <string name="tap_home_to_go_home">Chạm vào biểu tượng điều hướng ở giữa để về màn hình chính</string>
     <string name="press_center_to_go_home">Nhấn nút giữa để quay về màn hình chính</string>
+
+    <string name="car_network_title">Kết nối Wi-Fi</string>
+    <string name="car_network_connected">Đã kết nối với %1$s.</string>
+    <string name="car_network_not_connected">Chưa kết nối. Wi-Fi giúp bạn nhận bản cập nhật phần mềm, giờ chính xác và các dịch vụ trực tuyến.</string>
+    <string name="car_network_action">Cài đặt Wi-Fi</string>
+    <string name="car_bluetooth_title">Ghép nối điện thoại</string>
+    <string name="car_bluetooth_paired">Đã ghép nối: %1$s</string>
+    <string name="car_bluetooth_none">Chưa ghép nối điện thoại nào. Hãy ghép nối một điện thoại để gọi, nghe nội dung đa phương tiện và dùng Android Auto.</string>
+    <string name="car_bluetooth_action">Cài đặt Bluetooth</string>
+    <string name="car_lockscreen_title">Bảo vệ hồ sơ của bạn</string>
+    <string name="car_lockscreen_set">Đã đặt khóa màn hình.</string>
+    <string name="car_lockscreen_none">Nếu muốn, hãy yêu cầu mã PIN, hình mở khóa hoặc mật khẩu để mở khóa hồ sơ.</string>
+    <string name="car_lockscreen_action_set">Đặt khóa màn hình</string>
+    <string name="car_lockscreen_action_change">Thay đổi khóa màn hình</string>
+    <string name="car_google_title">Thêm Tài khoản Google</string>
+    <string name="car_google_added">Đã đăng nhập với tên %1$s.</string>
+    <string name="car_google_none">Cần thiết cho Cửa hàng Play và Android Auto.</string>
+    <string name="car_google_action">Thêm tài khoản</string>
+    <string name="car_profile_title">Chúng tôi nên gọi bạn là gì?</string>
+    <string name="car_profile_name_hint">Tên của bạn</string>
+    <string name="car_units_title">Đơn vị</string>
+    <string name="car_units_distance">Khoảng cách</string>
+    <string name="car_units_kilometers">Kilômét</string>
+    <string name="car_units_miles">Dặm</string>
+    <string name="car_units_temperature">Nhiệt độ</string>
+    <string name="car_units_celsius">Độ C (°C)</string>
+    <string name="car_units_fahrenheit">Độ F (°F)</string>
 </resources>

@@ -51,4 +51,31 @@
     <string name="theme_summary">Beim dunklen Design wird ein schwarzer Hintergrund verwendet, um bei bestimmten Displaytypen die Akkulaufzeit zu verbessern</string>
     <string name="dark">Dunkel</string>
     <string name="light">Hell</string>
+
+    <string name="car_network_title">Mit WLAN verbinden</string>
+    <string name="car_network_connected">Verbunden mit %1$s.</string>
+    <string name="car_network_not_connected">Nicht verbunden. Über WLAN erhältst du Software-Updates, die richtige Uhrzeit und Onlinedienste.</string>
+    <string name="car_network_action">WLAN-Einstellungen</string>
+    <string name="car_bluetooth_title">Smartphone koppeln</string>
+    <string name="car_bluetooth_paired">Gekoppelt: %1$s</string>
+    <string name="car_bluetooth_none">Noch kein Smartphone gekoppelt. Kopple eines für Anrufe, Medien und Android Auto.</string>
+    <string name="car_bluetooth_action">Bluetooth-Einstellungen</string>
+    <string name="car_lockscreen_title">Profil schützen</string>
+    <string name="car_lockscreen_set">Eine Displaysperre ist eingerichtet.</string>
+    <string name="car_lockscreen_none">Optional eine PIN, ein Muster oder ein Passwort zum Entsperren deines Profils verlangen.</string>
+    <string name="car_lockscreen_action_set">Displaysperre einrichten</string>
+    <string name="car_lockscreen_action_change">Displaysperre ändern</string>
+    <string name="car_google_title">Google-Konto hinzufügen</string>
+    <string name="car_google_added">Angemeldet als %1$s.</string>
+    <string name="car_google_none">Für den Play Store und Android Auto erforderlich.</string>
+    <string name="car_google_action">Konto hinzufügen</string>
+    <string name="car_profile_title">Wie sollen wir dich nennen?</string>
+    <string name="car_profile_name_hint">Dein Name</string>
+    <string name="car_units_title">Einheiten</string>
+    <string name="car_units_distance">Entfernung</string>
+    <string name="car_units_kilometers">Kilometer</string>
+    <string name="car_units_miles">Meilen</string>
+    <string name="car_units_temperature">Temperatur</string>
+    <string name="car_units_celsius">Celsius (°C)</string>
+    <string name="car_units_fahrenheit">Fahrenheit (°F)</string>
 </resources>
